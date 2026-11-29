@@ -1,10 +1,13 @@
 {
   "meta": {
-    "checked_at": "2026-11-28T22:53:27.934904+00:00",
+    "checked_at": "2026-11-29T23:13:31.454261+00:00",
     "data_date": "2026-11-27",
-    "status": "ok",
-    "errors": [],
-    "auctions_due_through": "2026-11-28",
+    "status": "degraded",
+    "errors": [
+      "EEX auction page: 504 Server Error: Gateway Time-out for url: https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
+      "EEX 2026 auction calendar link unavailable"
+    ],
+    "auctions_due_through": "2026-11-29",
     "methodology_version": "3.0.0"
   },
   "sources": {
@@ -4633,74 +4636,46 @@
     }
   },
   "procurement_window": {
-    "as_of": "2026-11-28",
-    "next_effective_from": null,
-    "mode": "simulation",
-    "current": {
-      "price": 84.56,
-      "formation_week": "2026-11-16",
-      "kind": "complete_estimate",
-      "auctions": 4,
-      "volume": 9922500,
-      "planned_volume": 9922500
-    },
-    "next": {
-      "price": 83.16,
-      "formation_week": "2026-11-23",
-      "kind": "complete_estimate",
-      "auctions": 4,
-      "volume": 9773000,
-      "planned_volume": 12564500
-    },
-    "score": 21.3,
-    "max_score": 100,
-    "spread": -1.4,
-    "impact_per_1000": -1400,
-    "threshold": 2.0,
-    "spread_points": 9.0,
-    "history_points": 12.3,
-    "percentile": 0.6923,
-    "history_weeks": 26,
-    "direction": "within_threshold",
-    "official_source_verified": true,
-    "market_source_verified": true,
-    "actionable": false
-  },
-  "morning_window": {
     "as_of": "2026-11-30",
     "next_effective_from": null,
     "mode": "simulation",
-    "current": {
-      "price": 84.56,
-      "formation_week": "2026-11-16",
-      "kind": "complete_estimate",
-      "auctions": 4,
-      "volume": 9922500,
-      "planned_volume": 9922500
-    },
-    "next": {
-      "price": 83.16,
-      "formation_week": "2026-11-23",
-      "kind": "complete_estimate",
-      "auctions": 4,
-      "volume": 9773000,
-      "planned_volume": 12564500
-    },
-    "score": 21.3,
+    "current": null,
+    "next": null,
+    "score": null,
     "max_score": 100,
-    "spread": -1.4,
-    "impact_per_1000": -1400,
-    "threshold": 2.0,
-    "spread_points": 9.0,
-    "history_points": 12.3,
-    "percentile": 0.6923,
-    "history_weeks": 26,
-    "direction": "within_threshold",
-    "evidence_as_of": "2026-11-28",
+    "spread": null,
+    "impact_per_1000": null,
+    "threshold": null,
+    "spread_points": null,
+    "history_points": null,
+    "percentile": null,
+    "history_weeks": 0,
+    "direction": null,
+    "official_source_verified": true,
+    "market_source_verified": false,
+    "actionable": false
+  },
+  "morning_window": {
+    "as_of": "2026-12-01",
+    "next_effective_from": null,
+    "mode": "simulation",
+    "current": null,
+    "next": null,
+    "score": null,
+    "max_score": 100,
+    "spread": null,
+    "impact_per_1000": null,
+    "threshold": null,
+    "spread_points": null,
+    "history_points": null,
+    "percentile": null,
+    "history_weeks": 0,
+    "direction": null,
+    "evidence_as_of": "2026-11-30",
     "actionable": false
   },
   "public_score": {
-    "score": 21.3,
+    "score": null,
     "max_score": 100,
     "model": "60/40",
     "mode": "simulation"
