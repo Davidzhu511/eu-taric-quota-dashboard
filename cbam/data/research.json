@@ -1,22 +1,26 @@
 {
   "meta": {
-    "updated_at": "2026-11-29T23:14:04+00:00",
-    "status": "public_only_fallback",
-    "producer": "github_actions",
-    "confidence": "公开市场快照",
-    "research_completed": false,
+    "updated_at": "2026-11-30T06:42:24+00:00",
+    "status": "research_note",
+    "producer": "chatgpt_research",
+    "confidence": "两周成交与修订日历经EEX核实；模拟评分来自原始晨间预计算",
+    "research_completed": true,
     "public_data_date": "2026-11-27",
     "public_checked_at": "2026-11-29T23:13:31.454261+00:00"
   },
   "overlay_score": null,
-  "headline": "暂无新增公开研究",
-  "summary": "最近拍卖日期为 2026-11-27。价格比较见购证窗口。",
-  "bullets": [],
+  "headline": "周五拍卖补全上周成交，11月30日独立复核模拟价差为1.40欧元",
+  "summary": "11月27日德国场以84.31欧元/吨CO₂成交154.80万份，补全上周实际成交。11月16日和23日起两个拍卖周加权清算价分别为84.56和83.16欧元/吨CO₂；对应11月30日开售前模拟的相邻窗口，下一期每千张低1,400欧元，未达到2欧元/张门槛。主分支当日窗口因EEX入口超时暂缺，比较已由EEX拍卖原表、修订日历及11月28日预计算交叉核实。",
+  "bullets": [
+    "2026-11-27德国场按EEX原表以84.31欧元/吨CO₂成交154.80万份。计入后，11月23日起一周四场成交共977.30万份，另有11月24日一场已确认取消，完整周加权清算价由前三场的82.94升至83.16欧元/吨CO₂。",
+    "11月30日当天主分支窗口因EEX入口返回504而未生成价格和总分。历史文件2026-11-28.json中存在as_of为2026-11-30的晨间预计算，证据日期保留2026-11-28，最近实拍日期为2026-11-27。按直接复核的EEX原表和日历，相邻窗口模拟为84.56与83.16欧元/张，下一期低1.40欧元/张，即每千张低1,400欧元。历史预计算总分21.3/100，本期价格百分位69.23%。",
+    "证书尚未开售，模拟差额不影响2026年进口按季度固定价管理。欧委会仍列2027-01-04公布2026年第四季度官方固定价。"
+  ],
   "sources": [
     "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
-    "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
-    "https://www.eex.com/en/markets/environmentals/environmental-indices",
-    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
-    "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng"
+    "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_Auction_Calendar_24.11.2026.pdf",
+    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/history/2026-11-28.json",
+    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/history/2026-11-30.json",
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
   ]
 }
