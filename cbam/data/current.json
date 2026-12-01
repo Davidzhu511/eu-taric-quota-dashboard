@@ -1,13 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-11-29T23:13:31.454261+00:00",
-    "data_date": "2026-11-27",
-    "status": "degraded",
-    "errors": [
-      "EEX auction page: 504 Server Error: Gateway Time-out for url: https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
-      "EEX 2026 auction calendar link unavailable"
-    ],
-    "auctions_due_through": "2026-11-29",
+    "checked_at": "2026-12-01T07:49:24.284293+00:00",
+    "data_date": "2026-11-30",
+    "status": "ok",
+    "errors": [],
+    "auctions_due_through": "2026-11-30",
     "methodology_version": "3.0.0"
   },
   "sources": {
@@ -3396,6 +3393,14 @@
       "status": "successful",
       "contract": "T3PA",
       "auction_name": "Auction 4. Period DE"
+    },
+    {
+      "date": "2026-11-30",
+      "price": 85.25,
+      "volume": 3488500,
+      "status": "successful",
+      "contract": "T3PA",
+      "auction_name": "Auction 4. Period CAP3 EU"
     }
   ],
   "cancelled_dates": [
@@ -3669,25 +3674,14 @@
   },
   "auction_analytics": {
     "latest": {
-      "date": "2026-11-27",
-      "price": 84.31,
-      "volume": 1548000,
+      "date": "2026-11-30",
+      "price": 85.25,
+      "volume": 3488500,
       "status": "successful",
       "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
+      "auction_name": "Auction 4. Period CAP3 EU"
     },
     "weekly": [
-      {
-        "week_start": "2025-05-05",
-        "week_end": "2025-05-11",
-        "price": 68.55,
-        "volume": 11343500,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
       {
         "week_start": "2025-05-12",
         "week_end": "2025-05-18",
@@ -4556,6 +4550,17 @@
         "planned_auctions": 5,
         "complete": true,
         "eligible_estimate": true
+      },
+      {
+        "week_start": "2026-11-30",
+        "week_end": "2026-12-06",
+        "price": 85.25,
+        "volume": 3488500,
+        "auctions": 1,
+        "planned_volume": 12017000,
+        "planned_auctions": 4,
+        "complete": false,
+        "eligible_estimate": false
       }
     ],
     "quarterly": [
@@ -4618,60 +4623,74 @@
       {
         "year": 2026,
         "quarter": 4,
-        "price": 86.21,
-        "volume": 89989000,
-        "auctions": 38,
+        "price": 86.17,
+        "volume": 93477500,
+        "auctions": 39,
         "complete": false
       }
     ],
     "stats": {
-      "latest_price": 84.31,
-      "latest_date": "2026-11-27",
-      "ma_5_auctions": 82.71,
-      "ma_20_auctions": 86.72,
+      "latest_price": 85.25,
+      "latest_date": "2026-11-30",
+      "ma_5_auctions": 83.64,
+      "ma_20_auctions": 86.59,
       "low_52w": 62.19,
       "high_52w": 91.34,
-      "position_52w": 0.7588,
-      "last_5_vs_20": -0.0463
+      "position_52w": 0.7911,
+      "last_5_vs_20": -0.0341
     }
   },
   "procurement_window": {
-    "as_of": "2026-11-30",
-    "next_effective_from": null,
-    "mode": "simulation",
-    "current": null,
-    "next": null,
-    "score": null,
-    "max_score": 100,
-    "spread": null,
-    "impact_per_1000": null,
-    "threshold": null,
-    "spread_points": null,
-    "history_points": null,
-    "percentile": null,
-    "history_weeks": 0,
-    "direction": null,
-    "official_source_verified": true,
-    "market_source_verified": false,
-    "actionable": false
-  },
-  "morning_window": {
     "as_of": "2026-12-01",
     "next_effective_from": null,
     "mode": "simulation",
-    "current": null,
+    "current": {
+      "price": 83.16,
+      "formation_week": "2026-11-23",
+      "kind": "complete_estimate",
+      "auctions": 4,
+      "volume": 9773000,
+      "planned_volume": 12564500
+    },
     "next": null,
     "score": null,
     "max_score": 100,
     "spread": null,
     "impact_per_1000": null,
-    "threshold": null,
+    "threshold": 2.0,
     "spread_points": null,
-    "history_points": null,
-    "percentile": null,
-    "history_weeks": 0,
+    "history_points": 16.9,
+    "percentile": 0.5769,
+    "history_weeks": 26,
     "direction": null,
-    "evidence_as_of": "2026-11-30",
+    "official_source_verified": true,
+    "market_source_verified": true,
+    "actionable": false
+  },
+  "morning_window": {
+    "as_of": "2026-12-02",
+    "next_effective_from": null,
+    "mode": "simulation",
+    "current": {
+      "price": 83.16,
+      "formation_week": "2026-11-23",
+      "kind": "complete_estimate",
+      "auctions": 4,
+      "volume": 9773000,
+      "planned_volume": 12564500
+    },
+    "next": null,
+    "score": null,
+    "max_score": 100,
+    "spread": null,
+    "impact_per_1000": null,
+    "threshold": 2.0,
+    "spread_points": null,
+    "history_points": 16.9,
+    "percentile": 0.5769,
+    "history_weeks": 26,
+    "direction": null,
+    "evidence_as_of": "2026-12-01",
     "actionable": false
   },
   "public_score": {
