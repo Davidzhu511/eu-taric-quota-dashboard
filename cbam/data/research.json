@@ -1,26 +1,31 @@
 {
   "meta": {
-    "updated_at": "2026-11-30T06:42:24+00:00",
+    "updated_at": "2026-12-01T06:50:56+00:00",
     "status": "research_note",
     "producer": "chatgpt_research",
-    "confidence": "两周成交与修订日历经EEX核实；模拟评分来自原始晨间预计算",
+    "confidence": "欧委会通过文本与EEX原表可核实；下游扩围为路透社援引理事会的临时协议消息",
     "research_completed": true,
     "public_data_date": "2026-11-27",
     "public_checked_at": "2026-11-29T23:13:31.454261+00:00"
   },
   "overlay_score": null,
-  "headline": "周五拍卖补全上周成交，11月30日独立复核模拟价差为1.40欧元",
-  "summary": "11月27日德国场以84.31欧元/吨CO₂成交154.80万份，补全上周实际成交。11月16日和23日起两个拍卖周加权清算价分别为84.56和83.16欧元/吨CO₂；对应11月30日开售前模拟的相邻窗口，下一期每千张低1,400欧元，未达到2欧元/张门槛。主分支当日窗口因EEX入口超时暂缺，比较已由EEX拍卖原表、修订日历及11月28日预计算交叉核实。",
+  "headline": "CBAM购证平台文本明确到账锁价与每张0.05欧元费用，欧盟下游扩围达成临时协议",
+  "summary": "欧委会11月25日通过C(2026) 8367 final，拟要求换价前全款到账，每张另收0.05欧元购证费。文本须经审查并在欧盟官方公报公布后生效，主要条款自2027-02-01适用。据路透社援引理事会声明，12月1日立法方达成下游扩围临时协议，拟自2028-01-01纳入417项下游产品，正式通过和最终税号清单待核。",
   "bullets": [
-    "2026-11-27德国场按EEX原表以84.31欧元/吨CO₂成交154.80万份。计入后，11月23日起一周四场成交共977.30万份，另有11月24日一场已确认取消，完整周加权清算价由前三场的82.94升至83.16欧元/吨CO₂。",
-    "11月30日当天主分支窗口因EEX入口返回504而未生成价格和总分。历史文件2026-11-28.json中存在as_of为2026-11-30的晨间预计算，证据日期保留2026-11-28，最近实拍日期为2026-11-27。按直接复核的EEX原表和日历，相邻窗口模拟为84.56与83.16欧元/张，下一期低1.40欧元/张，即每千张低1,400欧元。历史预计算总分21.3/100，本期价格百分位69.23%。",
-    "证书尚未开售，模拟差额不影响2026年进口按季度固定价管理。欧委会仍列2027-01-04公布2026年第四季度官方固定价。"
+    "欧委会授权条例C(2026) 8367 final于2026-11-25通过，次日以理事会文件16474/26公开登记。截至2026-12-01未核实公报刊登。第27条规定公报刊登日生效，主要条款从2027-02-01适用，第6条平台设立与管理自生效日适用。",
+    "第1、2、3、8、13条规定，在CBAM登记系统提交购证申请（单笔1至99,999张），经共同中央平台以欧元付款。购买日为平台收到已清算全款的自然日。资金在换价日当天或之后到账时，原申请取消，已付款项连同费用退回；平台确认付款后，证书记入申报人账户。财务应在开售前确定审批、欧元付款、到账和登记系统确认流程，并以具体价格切换日及平台营业时间安排支付。",
+    "第15条规定平台销售费每张0.05欧元，即每1,000张增加50欧元。证书单价和平台费在购买申请中分列；2026年进口仍使用对应进口季度固定证价。第4条规定回购通常每进口年度只能申请一次，并明确分批处理；首次年度申报和交证的现行截止日仍为2027-09-30。",
+    "据路透社2026-12-01援引欧盟理事会声明，理事会与欧洲议会就扩大范围和强化反规避达成临时协议，拟自2028-01-01纳入417项下游产品，主要涉及含较多钢铁或铝的加工或装配品。双方仍需正式通过；本轮未核实临时协议的完整CN清单。",
+    "12月1日主分支只能匹配11月30日证据日期的晨间模拟，仍缺两期价格、价差和评分。主分支成交数据截至11月27日。EEX原表已确认11月30日成交348.85万份、清算价85.25欧元/吨CO₂，为本周首场。11月23日起完整周的已核实市场参考为83.16欧元/吨CO₂，下一期尚无符合模型条件的估值。"
   ],
   "sources": [
+    "https://ec.europa.eu/info/law/better-regulation/api/download/090166e5377420f0",
+    "https://data.consilium.europa.eu/doc/document/ST-16474-2026-INIT/en/pdf",
+    "https://www.reuters.com/business/energy/eu-council-parliament-reach-provisional-deal-strengthen-carbon-emissions-scheme-2026-12-01/",
+    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29",
+    "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng/pdf",
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
     "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
-    "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_Auction_Calendar_24.11.2026.pdf",
-    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/history/2026-11-28.json",
-    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/history/2026-11-30.json",
-    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/history/2026-11-30.json"
   ]
 }
