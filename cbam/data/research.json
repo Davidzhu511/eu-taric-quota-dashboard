@@ -1,29 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-02T06:44:04+00:00",
-    "status": "research_note",
-    "producer": "chatgpt_research",
-    "confidence": "理事会与欧委会公告及EEX原表已核实；扩围仍处临时协议阶段，证价属模拟",
-    "research_completed": true,
-    "public_data_date": "2026-11-30",
-    "public_checked_at": "2026-12-01T07:49:24.284293+00:00"
+    "updated_at": "2026-12-02T14:31:59+00:00",
+    "status": "public_only_fallback",
+    "producer": "github_actions",
+    "confidence": "公开市场快照",
+    "research_completed": false,
+    "public_data_date": "2026-12-01",
+    "public_checked_at": "2026-12-02T14:31:56.223822+00:00"
   },
   "overlay_score": null,
-  "headline": "欧盟官方确认CBAM下游扩围临时协议，并明确远程销售拟自2028年7月起由卖方交证",
-  "summary": "理事会和欧委会确认临时协议拟自2028-01-01把417个下游CN税号纳入CBAM，并对已纳入CBAM商品的远程销售拟自2028-07-01由卖方负责交证，不设货值门槛。完整协议与税号将于技术定稿后、正式通过前公布。12月2日开售前模拟本期估值为83.16欧元/张，下一期尚未达到估值条件。",
-  "bullets": [
-    "欧盟理事会公告996/26和欧委会公告IP/26/2634确认2028-01-01拟新增417个下游CN税号。理事会明确双方仍需正式通过，技术定稿后的完整法规及清单会在正式通过前公布。欧委会公告称正式法规将在欧盟官方公报刊登20天后生效，新增税号的适用日期与法规生效日期应分别核对。",
-    "临时协议拟自2028-07-01要求所有远程销售的CBAM覆盖货物交证，不论货值，义务由卖方承担。经营面向欧盟的远程销售业务时，可在签订覆盖该日期的合同时明确由谁承担CBAM成本及数据提供责任。普通钢材进口仍按现行口径管理，具体商品在扩围后的归属应依据届时公布的法规税号。",
-    "欧委会公布此次筛选依据为碳相关成本至少占产品总成本的5%、进口量至少占欧盟该产品市场的10%、相关生产排放至少15万吨CO₂。筛选依据用于解释清单形成，单个产品仍需核对正式CN税号。",
-    "GitHub主分支已更新到2026-11-30的成交数据，状态恢复为ok。采用as_of为2026-12-02的晨间预计算，证据日期保留2026-12-01。本期模拟估值83.16欧元/张，过去26个完整周的百分位为57.69%。EEX原表已独立核实2026-12-01以83.01欧元/吨CO₂成交348.85万份。本周前两场加权价84.13欧元/吨CO₂，合计697.70万份，占计划量58.06%，尚无合格的下一期估值、价差或完整评分。"
-  ],
+  "headline": "暂无新增公开研究",
+  "summary": "最近拍卖日期为 2026-12-01。价格比较见购证窗口。",
+  "bullets": [],
   "sources": [
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
-    "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
-    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29",
     "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
-    "https://www.eex.com/fileadmin/Global/News/EEX/EEX_Customer_Information/2026/20261124_CI_Adjustment_of_Auction_Calendar.pdf",
+    "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
+    "https://www.eex.com/en/markets/environmentals/environmental-indices",
     "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
-    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/current.json"
+    "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng"
   ]
 }
