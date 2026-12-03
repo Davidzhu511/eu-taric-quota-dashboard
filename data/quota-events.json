@@ -3,7 +3,7 @@
   "retention_days": 45,
   "sources": {
     "EU": {
-      "checked_at": "2026-12-03T09:21:25+01:00",
+      "checked_at": "2026-12-03T16:53:55+01:00",
       "official_update_date": "2026-12-02",
       "dataset_version": null,
       "validity_period": "01-10-2026 - 31-12-2026",
@@ -15,7 +15,7 @@
       "pending_unknown_count": 0
     },
     "UK": {
-      "checked_at": "2026-12-03T09:23:03+01:00",
+      "checked_at": "2026-12-03T16:55:13+01:00",
       "official_update_date": "2026-12-02",
       "dataset_version": "1.0.1026",
       "validity_period": "2026-10-01 — 2026-12-31",
