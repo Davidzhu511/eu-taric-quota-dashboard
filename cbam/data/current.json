@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-03T18:56:46.315058+00:00",
-    "data_date": "2026-12-03",
+    "checked_at": "2026-12-04T23:58:59.757904+00:00",
+    "data_date": "2026-12-04",
     "status": "ok",
     "errors": [],
-    "auctions_due_through": "2026-12-03",
+    "auctions_due_through": "2026-12-04",
     "methodology_version": "3.0.0"
   },
   "sources": {
@@ -3417,6 +3417,14 @@
       "status": "successful",
       "contract": "T3PA",
       "auction_name": "Auction 4. Period CAP3 EU"
+    },
+    {
+      "date": "2026-12-04",
+      "price": 84.05,
+      "volume": 1548000,
+      "status": "successful",
+      "contract": "T3PA",
+      "auction_name": "Auction 4. Period DE"
     }
   ],
   "cancelled_dates": [
@@ -3690,12 +3698,12 @@
   },
   "auction_analytics": {
     "latest": {
-      "date": "2026-12-03",
-      "price": 83.92,
-      "volume": 3492000,
+      "date": "2026-12-04",
+      "price": 84.05,
+      "volume": 1548000,
       "status": "successful",
       "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
+      "auction_name": "Auction 4. Period DE"
     },
     "weekly": [
       {
@@ -4571,11 +4579,11 @@
         "week_start": "2026-11-30",
         "week_end": "2026-12-06",
         "price": 84.06,
-        "volume": 10469000,
-        "auctions": 3,
+        "volume": 12017000,
+        "auctions": 4,
         "planned_volume": 12017000,
         "planned_auctions": 4,
-        "complete": false,
+        "complete": true,
         "eligible_estimate": true
       }
     ],
@@ -4639,25 +4647,25 @@
       {
         "year": 2026,
         "quarter": 4,
-        "price": 85.99,
-        "volume": 100458000,
-        "auctions": 41,
+        "price": 85.96,
+        "volume": 102006000,
+        "auctions": 42,
         "complete": false
       }
     ],
     "stats": {
-      "latest_price": 83.92,
-      "latest_date": "2026-12-03",
-      "ma_5_auctions": 83.93,
-      "ma_20_auctions": 86.06,
+      "latest_price": 84.05,
+      "latest_date": "2026-12-04",
+      "ma_5_auctions": 84.11,
+      "ma_20_auctions": 85.79,
       "low_52w": 62.19,
       "high_52w": 91.34,
-      "position_52w": 0.7455,
-      "last_5_vs_20": -0.0247
+      "position_52w": 0.7499,
+      "last_5_vs_20": -0.0196
     }
   },
   "procurement_window": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-05",
     "next_effective_from": null,
     "mode": "simulation",
     "current": {
@@ -4671,9 +4679,9 @@
     "next": {
       "price": 84.06,
       "formation_week": "2026-11-30",
-      "kind": "partial_estimate",
-      "auctions": 3,
-      "volume": 10469000,
+      "kind": "complete_estimate",
+      "auctions": 4,
+      "volume": 12017000,
       "planned_volume": 12017000
     },
     "score": 60.4,
@@ -4691,7 +4699,7 @@
     "actionable": false
   },
   "morning_window": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-07",
     "next_effective_from": null,
     "mode": "simulation",
     "current": {
@@ -4705,9 +4713,9 @@
     "next": {
       "price": 84.06,
       "formation_week": "2026-11-30",
-      "kind": "partial_estimate",
-      "auctions": 3,
-      "volume": 10469000,
+      "kind": "complete_estimate",
+      "auctions": 4,
+      "volume": 12017000,
       "planned_volume": 12017000
     },
     "score": 60.4,
@@ -4720,7 +4728,7 @@
     "percentile": 0.5769,
     "history_weeks": 26,
     "direction": "within_threshold",
-    "evidence_as_of": "2026-12-03",
+    "evidence_as_of": "2026-12-05",
     "actionable": false
   },
   "public_score": {
