@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-05T23:21:02.365912+00:00",
+    "checked_at": "2026-12-06T23:29:08.888316+00:00",
     "data_date": "2026-12-04",
     "status": "ok",
     "errors": [],
-    "auctions_due_through": "2026-12-05",
+    "auctions_due_through": "2026-12-06",
     "methodology_version": "3.0.0"
   },
   "sources": {
@@ -4665,7 +4665,7 @@
     }
   },
   "procurement_window": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "next_effective_from": null,
     "mode": "simulation",
     "current": {
@@ -4699,18 +4699,10 @@
     "actionable": false
   },
   "morning_window": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "next_effective_from": null,
     "mode": "simulation",
     "current": {
-      "price": 83.16,
-      "formation_week": "2026-11-23",
-      "kind": "complete_estimate",
-      "auctions": 4,
-      "volume": 9773000,
-      "planned_volume": 12564500
-    },
-    "next": {
       "price": 84.06,
       "formation_week": "2026-11-30",
       "kind": "complete_estimate",
@@ -4718,17 +4710,18 @@
       "volume": 12017000,
       "planned_volume": 12017000
     },
-    "score": 60.4,
+    "next": null,
+    "score": null,
     "max_score": 100,
-    "spread": 0.9,
-    "impact_per_1000": 900,
+    "spread": null,
+    "impact_per_1000": null,
     "threshold": 2.0,
-    "spread_points": 43.5,
+    "spread_points": null,
     "history_points": 16.9,
     "percentile": 0.5769,
     "history_weeks": 26,
-    "direction": "within_threshold",
-    "evidence_as_of": "2026-12-06",
+    "direction": null,
+    "evidence_as_of": "2026-12-07",
     "actionable": false
   },
   "public_score": {
