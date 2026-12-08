@@ -2,12 +2,12 @@
   "meta": {
     "jurisdiction": "UK",
     "title": "英国钢铁Category 4配额看板",
-    "checked_at": "2026-12-07T21:17:44+01:00",
-    "official_update_date": "2026-12-06",
-    "dataset_version": "1.0.1030",
+    "checked_at": "2026-12-08T20:09:34+01:00",
+    "official_update_date": "2026-12-08",
+    "dataset_version": "1.0.1031",
     "validity_period": "2026-10-01 — 2026-12-31",
     "next_period": "2027-01-01 — 2027-03-31",
-    "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+    "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
     "dataset_page_url": "https://www.data.gov.uk/dataset/4a478c7e-16c7-4c28-ab9b-967bb79342e9/uk-trade-quotas1",
     "legislation_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
     "implementation_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/implementation-notifications-on-the-transitional-exemption-quota-administration-and-the-ukraine-exclusion",
@@ -46,7 +46,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": false,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     },
@@ -76,7 +76,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": false,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     },
@@ -106,7 +106,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": false,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     },
@@ -136,7 +136,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": false,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     },
@@ -166,7 +166,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": true,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     }
@@ -198,7 +198,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": false,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     },
@@ -228,7 +228,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": false,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     },
@@ -258,7 +258,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": false,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     },
@@ -288,7 +288,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": false,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     },
@@ -318,7 +318,7 @@
       "headings": "7210 – Flat-rolled products of iron or non-alloy steel, of a width of 600|mm or more, clad, plated or coated|7212 – Flat-rolled products of iron or non-alloy steel, of a width of less than 600|mm, clad, plated or coated|7225 – Flat-rolled products of other alloy steel, of a width of 600|mm or more|7226 – Flat-rolled products of other alloy steel, of a width of less than 600|mm",
       "out_of_quota_tariff_pct": 50,
       "china_uses_this_pool": true,
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1030/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1031/reports/quotas-including-current-volumes/data?format=csv&download",
       "stale": false,
       "error": ""
     }
