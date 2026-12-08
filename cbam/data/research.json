@@ -1,28 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-07T06:49:02+00:00",
-    "status": "research_note",
-    "producer": "chatgpt_research",
-    "confidence": "官方文件与EEX原表交叉核实；修法尚待通过",
-    "research_completed": true,
-    "public_data_date": "2026-12-04",
-    "public_checked_at": "2026-12-06T23:29:08.888316+00:00"
+    "updated_at": "2026-12-08T05:44:08+00:00",
+    "status": "public_only_fallback",
+    "producer": "github_actions",
+    "confidence": "公开市场快照",
+    "research_completed": false,
+    "public_data_date": "2026-12-07",
+    "public_checked_at": "2026-12-08T05:44:02.303728+00:00"
   },
   "overlay_score": null,
-  "headline": "ETS1市场稳定储备修法进入理事会批准准备阶段；周一模拟价差不变",
-  "summary": "2026-12-04理事会秘书处文件16689/26请求常驻代表委员会确认妥协案并建议理事会正式批准；登记会议日期为12月9日。文件不是已经通过的法规。12月4日德国场成交价84.05欧元，11月30日形成周四场完整成交量加权价84.06欧元，与晨间估值同为84.06；12月7日模拟窗口价差仍为0.90欧元/张，未触发门槛。",
-  "bullets": [
-    "2026/0085(COD)：欧洲议会于11月24日通过一读立场；12月4日I/A文件16689/26要求常驻代表委员会确认并建议将议会立场（PE-CONS 67/26）列为理事会未来会议A项，文件记载保加利亚拟反对、意大利拟弃权；12月9日为登记会议日期，并非已确认的正式通过或生效日。",
-    "既有妥协案拟把MSR配额注销阈值从4亿提高至7亿，以增强未来供应缓冲；不等于立即增加3亿拍卖配额。不据此调整当前CBAM报价或评分，继续关注正式批准及公报。",
-    "EEX原表：12月4日德国场€84.05、1,548,000张；11月30日形成周四场共12,017,000张，成交量加权价€84.05867，四舍五入€84.06，周内三场预估€84.05995同样四舍五入€84.06。12月7日当日模拟窗口本期€83.16、下一期€84.06，每千张价差€900，评分60.4，百分位57.69%，开售前不可办理。",
-    "2026年进口仍按季度固定价，Q4官方价格计划2027年1月4日发布；不使用模拟周价计算2026年实际负债。"
-  ],
+  "headline": "暂无新增公开研究",
+  "summary": "最近拍卖日期为 2026-12-07。价格比较见购证窗口。",
+  "bullets": [],
   "sources": [
-    "https://data.consilium.europa.eu/doc/document/ST-16689-2026-INIT/en/pdf",
-    "https://www.consilium.europa.eu/en/documents/public-register/latest/?page=7",
-    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/ets-market-stability-reserve-council-and-parliament-reach-provisional-agreement-on-targeted-amendment/",
     "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
-    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
+    "https://www.eex.com/en/markets/environmentals/environmental-indices",
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng"
   ]
 }
