@@ -1,30 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-08T06:50:43+00:00",
-    "status": "research_note",
-    "producer": "chatgpt_research",
-    "confidence": "欧盟理事会正式公开文件与官方日程；具体条款仍在谈判，附件未能核实",
-    "research_completed": true,
-    "public_data_date": "2026-12-07",
-    "public_checked_at": "2026-12-08T05:44:02.303728+00:00"
+    "updated_at": "2026-12-09T02:49:51+00:00",
+    "status": "public_only_fallback",
+    "producer": "github_actions",
+    "confidence": "公开市场快照",
+    "research_completed": false,
+    "public_data_date": "2026-12-08",
+    "public_checked_at": "2026-12-09T02:49:47.487024+00:00"
   },
   "overlay_score": null,
-  "headline": "ETS改革：理事会主席国拟放缓CBAM免费配额退出并引入RECLA",
-  "summary": "2026-12-07理事会文件16578/26（2026/0212(COD)）提出修改工业免费配额、剩余碳泄漏风险支持以及CBAM系数。12月8日拟审议新增措施，12月11日环境理事会拟确定谈判立场；并非正式通过或生效的法律。若最终放缓免费配额退出，对钢材CBAM证书数量及未来碳成本增长路径具有潜在影响。具体逐年系数未核实，目前仍按现行法规核算。",
-  "bullets": [
-    "16578/26第10段：为缓解跨行业修正系数（CSCF）影响，拟追加7500万份工业免费配额，其中1500万份来源于较慢的CBAM免费配额退出；4000万份拟定向支持碳泄漏风险最高的行业。",
-    "第10、15(C)(d)段：拟由工业脱碳银行划拨3000万份配额支持面临风险的部门投资，并引入剩余碳泄漏调整机制RECLA，规模约7000万份，与放缓免费分配退出的7.5%安排相关，文件明确相应调整CBAM系数。7.5%不是CBAM税率减免7.5个百分点；这些拟议配额也不等于即时新增拍卖量。附件ADD1未能读取，不推算逐年系数或吨钢实际金额。",
-    "第13段：2026-12-08常驻代表委员会拟审议CBAM行业剩余碳泄漏风险措施；12月11日环境理事会寻求确定谈判立场。应继续核对最终文本、适用年度以及CBAM免费分配调整方法；在法规修改前不得下调钢材合同预算。未核实第22(2)/(2a)条季度持有义务有任何正式变化。",
-    "另案2025/0419(COD)：12月4日登记文件ST 16646 2026 INIT，12月9日Coreper II拟确认下游商品及反规避最终妥协文本；正文尚不可访问，不能将草案视作生效法规，也不能判断是否调整季度义务。",
-    "12月8日当日模拟窗口本期€84.06；12月7日EEX场€84.19、2,791,500份，仅一场，占当周计划11,863,000份的23.53%，下一期估值、价差及总分均缺项属正常，百分位57.69%。按计划12月9日三场累计约63.45%，尚不足2/3，最早12月10日第四场完成后可满足估值量条件，仍须核实已到期全部场次。2026年Q4官方季价计划2027-01-04公布。"
-  ],
+  "headline": "暂无新增公开研究",
+  "summary": "最近拍卖日期为 2026-12-08。价格比较见购证窗口。",
+  "bullets": [],
   "sources": [
-    "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf#page=1",
-    "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
-    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",
-    "https://www.consilium.europa.eu/en/documents/public-register/latest/?page=18",
-    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0419(COD)",
     "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
-    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
+    "https://www.eex.com/en/markets/environmentals/environmental-indices",
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng"
   ]
 }
