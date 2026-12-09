@@ -1,22 +1,30 @@
 {
   "meta": {
-    "updated_at": "2026-12-09T02:49:51+00:00",
-    "status": "public_only_fallback",
-    "producer": "github_actions",
-    "confidence": "公开市场快照",
-    "research_completed": false,
+    "updated_at": "2026-12-09T06:52:08+00:00",
+    "status": "research_note",
+    "producer": "chatgpt_research",
+    "confidence": "欧洲议会官方新闻稿PDF已直接核读；委员会方案未正式生效、逐年系数待确认",
+    "research_completed": true,
     "public_data_date": "2026-12-08",
     "public_checked_at": "2026-12-09T02:49:47.487024+00:00"
   },
   "overlay_score": null,
-  "headline": "暂无新增公开研究",
-  "summary": "最近拍卖日期为 2026-12-08。价格比较见购证窗口。",
-  "bullets": [],
+  "headline": "欧洲议会ENVI支持CBAM免费配额退出延至2038年及出口保护",
+  "summary": "欧洲议会2026-12-07 19:24新闻稿20261204IPR49239确认，ENVI以54票赞成、31票反对、2票弃权通过ETS改革草案（2026/0212(COD)）。支持CBAM相关免费配额到2038年完全退出，退出路径比欧委会原提案更平缓，并拟为出口至无同等碳定价的国家提供最高相当于1.14亿份配额的保护机制。现行法完全退出年份仍为2034，未改变2026/2027当期义务。",
+  "bullets": [
+    "2038是CBAM相关免费配额完全退出年份的拟议修改，不是CBAM开征日期或延迟履约；欧委会7月提案本已提出2038年，新的事实为欧洲议会委员会表决以及支持较其更平缓的逐年退出路径，不能视为最终法律。",
+    "若未来修法落实，CBAM数量计算中的免费分配调整可能增加，钢材进口商碳成本增速有望放缓；欧盟出口保护如落实可能改善欧洲钢厂在无同等碳定价第三国的竞争力。官方新闻稿未公布逐年修改系数及出口保护具体适用条件，不能直接测算节省张数、实际金额或当期税率。欧洲议会全会预计2026-12-14至17审议；理事会12-11拟确定谈判立场。",
+    "2026-12-08 Coreper I就ETS改革准备会议，但截至12-09晨未核实其公开决定或更新后的具体附件。2025/0419(COD)下游扩围最终妥协文本拟12-09审议，尚未核实第22(2)/(2a)季度持证规定的正式变化。",
+    "12月9日当日模拟窗口本期€84.06，12月8日EEX拍卖€83.37，12月7日€84.19，两场共5,583,000份，占计划11,863,000份47.06%；两场成交量加权观察值€83.78，不符合模型下一期估值条件；下一期、价差和评分保持null。最早12月10日第四场完成后可能满足估值量条件；当前百分位57.69%。2026年Q4官方季价计划2027-01-04公布。"
+  ],
   "sources": [
+    "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261204IPR49239/20261204IPR49239_en.pdf",
+    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",
+    "https://research.europarl.europa.eu/EPRS_BRI(2026)791491?locale=EN",
+    "https://www.consilium.europa.eu/en/meetings/mpo/2026/12/coreper-i-(373970)/",
+    "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+    "https://data.consilium.europa.eu/doc/document/CM-5336-2026-INIT/en/pdf#page=1",
     "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
-    "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
-    "https://www.eex.com/en/markets/environmentals/environmental-indices",
-    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
-    "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng"
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
   ]
 }
