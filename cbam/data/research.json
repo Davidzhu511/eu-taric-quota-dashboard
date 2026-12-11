@@ -1,30 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T06:48:32+00:00",
-    "status": "research_note",
-    "producer": "chatgpt_research",
-    "confidence": "欧洲议会立法追踪及妥协文本原件、理事会A项议程和EEX原表核实；尚未生效",
-    "research_completed": true,
-    "public_data_date": "2026-12-09",
-    "public_checked_at": "2026-12-10T07:01:49.837755+00:00"
+    "updated_at": "2026-12-11T08:36:12+00:00",
+    "status": "public_only_fallback",
+    "producer": "github_actions",
+    "confidence": "公开市场快照",
+    "research_completed": false,
+    "public_data_date": "2026-12-10",
+    "public_checked_at": "2026-12-11T08:36:08.683673+00:00"
   },
   "overlay_score": null,
-  "headline": "CBAM最终妥协获ENVI批准；ETS1储备修法列入12月11日正式批准议程",
-  "summary": "2026-12-10欧洲议会ENVI批准2025/0419(COD)临时妥协文本，官方PE798.807与理事会16912/26第22(2)条拟修订一致，2027年季度持证计算可用2026年实际排放数据（年度申报前可待核查）。尚需议会全会及理事会正式通过并公报生效。另案ETS1市场稳定储备阈值修法已于12月9日获Coreper批准并列入12月11日环境理事会A项正式批准议程。",
-  "bullets": [
-    "议会Legislative Observatory明确12月10日委员会批准一读机构间谈判妥协，PE798.807原始PDF已交叉核读，拟增加2027年可使用2026年实际嵌入排放数据（包括待核查）的安排，不改变50%比例。未获得正式生效法规前仍按现行第22(2)/(2a)条管理适用季度、数量和资金。",
-    "2026/0085(COD)：理事会文件16927/26（2026-12-10）第1项明确MSR修法已获12月9日Coreper I批准，列12月11日环境理事会A项待正式通过，妥协案注销阈值拟从4亿调至7亿；不相当于立即投放3亿份配额。截至12月11日晨未核实正式通过结果。另案2026/0212(COD)整体ETS改革同日拟议定谈判立场。",
-    "EEX独立核实12月10日场€81.81、2,791,500份；12月7日至10日四场合计10,318,500份，占当周计划11,863,000份86.98%，加权€82.85895（€82.86）。相较本期模拟€84.06，独立复核下一期估值低€1.20/张、每千张低€1200，未达到€2门槛。尚非欧委会周价或看板正式评分；当前百分位57.69%，无办理建议。",
-    "截至德国12月11日晨，仓库日期匹配morning_window证据日期为12-10、仓库最新成交仍为12-09；两次连续应更新工作日的晨间均缺上一交易日，已用EEX补充核查但不代替Actions数据或评分。2026年进口仍按季度固定价，Q4官方价计划2027-01-04公布。"
-  ],
+  "headline": "暂无新增公开研究",
+  "summary": "最近拍卖日期为 2026-12-10。价格比较见购证窗口。",
+  "bullets": [],
   "sources": [
-    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0419(COD)",
-    "https://www.europarl.europa.eu/RegData/commissions/envi/inag/2026/12-09/ENVI_AG(2026)798807_EN.pdf",
-    "https://data.consilium.europa.eu/doc/document/ST-16912-2026-INIT/en/pdf",
-    "https://data.consilium.europa.eu/doc/document/ST-16927-2026-INIT/en/pdf",
-    "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/ets-market-stability-reserve-council-and-parliament-reach-provisional-agreement-on-targeted-amendment/",
     "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
-    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
+    "https://www.eex.com/en/markets/environmentals/environmental-indices",
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng"
   ]
 }
