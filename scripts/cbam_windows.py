@@ -148,7 +148,10 @@ def score_window(p, n, weekly):
     prior = [w for w in weekly if w["week_start"] < p["formation_week"]][-26:]
     result["history_weeks"] = sum(bool(w["complete"]) for w in prior)
     if result["history_weeks"] == 26:
-        rank = sum((w["price"] < price) + 0.5 * (w["price"] == price) for w in prior) / 26
+        lower = sum(w["price"] < price for w in prior)
+        equal = sum(w["price"] == price for w in prior)
+        result.update(history_lower=lower, history_equal=equal)
+        rank = (lower + 0.5 * equal) / 26
         result.update(percentile=round(rank, 4), history_points=round(40 * (1 - rank), 1))
     if n:
         spread = round(n["price"] - price, 2)
@@ -158,6 +161,25 @@ def score_window(p, n, weekly):
         if result["history_weeks"] == 26:
             result["score"] = round(points + 40 * (1 - rank), 1)
     return result
+
+
+def replay_pairs(weekly):
+    """Ex-post illustrations. Never use a later week for the historical rank."""
+    out = []
+    for first, second in zip(weekly, weekly[1:]):
+        if not (first.get("complete") and second.get("complete")):
+            continue
+        if date.fromisoformat(second["week_start"]) - date.fromisoformat(first["week_start"]) != WEEK:
+            continue
+        def quote(row):
+            return dict(price=row["price"], formation_week=row["week_start"],
+                        kind="complete_estimate", volume=row["volume"], auctions=row["auctions"])
+        current, following = quote(first), quote(second)
+        score = score_window(current, following, weekly)
+        if score["score"] is not None:
+            out.append(dict(current=current, next=following, mode="simulation",
+                            actionable=False, **score))
+    return out
 
 
 def empty_auction_week(target, calendars):
