@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-12-13T06:58:02.709460+00:00",
+    "checked_at": "2026-12-13T09:47:57.681789+00:00",
     "data_date": "2026-12-11",
     "status": "ok",
     "errors": [],
@@ -4702,7 +4702,669 @@
       "high_52w": 91.34,
       "position_52w": 0.6467,
       "last_5_vs_20": -0.0219
-    }
+    },
+    "replay": [
+      {
+        "current": {
+          "price": 78.86,
+          "formation_week": "2026-07-06",
+          "kind": "complete_estimate",
+          "volume": 10832500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 78.74,
+          "formation_week": "2026-07-13",
+          "kind": "complete_estimate",
+          "volume": 8310500,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 37.4,
+        "max_score": 100,
+        "spread": -0.12,
+        "impact_per_1000": -120,
+        "threshold": 2.0,
+        "spread_points": 28.2,
+        "history_points": 9.2,
+        "percentile": 0.7692,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 20,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 78.74,
+          "formation_week": "2026-07-13",
+          "kind": "complete_estimate",
+          "volume": 8310500,
+          "auctions": 4
+        },
+        "next": {
+          "price": 82.6,
+          "formation_week": "2026-07-20",
+          "kind": "complete_estimate",
+          "volume": 9119500,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 69.2,
+        "max_score": 100,
+        "spread": 3.86,
+        "impact_per_1000": 3860,
+        "threshold": 2.0,
+        "spread_points": 60,
+        "history_points": 9.2,
+        "percentile": 0.7692,
+        "history_weeks": 26,
+        "direction": "current_cheaper",
+        "history_lower": 20,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 82.6,
+          "formation_week": "2026-07-20",
+          "kind": "complete_estimate",
+          "volume": 9119500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 81.5,
+          "formation_week": "2026-07-27",
+          "kind": "complete_estimate",
+          "volume": 7739500,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 16.6,
+        "max_score": 100,
+        "spread": -1.1,
+        "impact_per_1000": -1100,
+        "threshold": 2.0,
+        "spread_points": 13.5,
+        "history_points": 3.1,
+        "percentile": 0.9231,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 24,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 81.5,
+          "formation_week": "2026-07-27",
+          "kind": "complete_estimate",
+          "volume": 7739500,
+          "auctions": 4
+        },
+        "next": {
+          "price": 80.79,
+          "formation_week": "2026-08-03",
+          "kind": "complete_estimate",
+          "volume": 9119500,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 22.4,
+        "max_score": 100,
+        "spread": -0.71,
+        "impact_per_1000": -710,
+        "threshold": 2.0,
+        "spread_points": 19.4,
+        "history_points": 3.1,
+        "percentile": 0.9231,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 24,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 80.79,
+          "formation_week": "2026-08-03",
+          "kind": "complete_estimate",
+          "volume": 9119500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 81.58,
+          "formation_week": "2026-08-10",
+          "kind": "complete_estimate",
+          "volume": 7739500,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 44.9,
+        "max_score": 100,
+        "spread": 0.79,
+        "impact_per_1000": 790,
+        "threshold": 2.0,
+        "spread_points": 41.9,
+        "history_points": 3.1,
+        "percentile": 0.9231,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 24,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 81.58,
+          "formation_week": "2026-08-10",
+          "kind": "complete_estimate",
+          "volume": 7739500,
+          "auctions": 4
+        },
+        "next": {
+          "price": 81.14,
+          "formation_week": "2026-08-17",
+          "kind": "complete_estimate",
+          "volume": 9120500,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 24.9,
+        "max_score": 100,
+        "spread": -0.44,
+        "impact_per_1000": -440,
+        "threshold": 2.0,
+        "spread_points": 23.4,
+        "history_points": 1.5,
+        "percentile": 0.9615,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 25,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 81.14,
+          "formation_week": "2026-08-17",
+          "kind": "complete_estimate",
+          "volume": 9120500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 82.71,
+          "formation_week": "2026-08-24",
+          "kind": "complete_estimate",
+          "volume": 7457000,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 58.2,
+        "max_score": 100,
+        "spread": 1.57,
+        "impact_per_1000": 1570,
+        "threshold": 2.0,
+        "spread_points": 53.5,
+        "history_points": 4.6,
+        "percentile": 0.8846,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 23,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 82.71,
+          "formation_week": "2026-08-24",
+          "kind": "complete_estimate",
+          "volume": 7457000,
+          "auctions": 4
+        },
+        "next": {
+          "price": 82.41,
+          "formation_week": "2026-08-31",
+          "kind": "complete_estimate",
+          "volume": 11372500,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 25.5,
+        "max_score": 100,
+        "spread": -0.3,
+        "impact_per_1000": -300,
+        "threshold": 2.0,
+        "spread_points": 25.5,
+        "history_points": 0.0,
+        "percentile": 1.0,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 26,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 82.41,
+          "formation_week": "2026-08-31",
+          "kind": "complete_estimate",
+          "volume": 11372500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 84.44,
+          "formation_week": "2026-09-07",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 63.1,
+        "max_score": 100,
+        "spread": 2.03,
+        "impact_per_1000": 2030,
+        "threshold": 2.0,
+        "spread_points": 60,
+        "history_points": 3.1,
+        "percentile": 0.9231,
+        "history_weeks": 26,
+        "direction": "current_cheaper",
+        "history_lower": 24,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 84.44,
+          "formation_week": "2026-09-07",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "next": {
+          "price": 85.12,
+          "formation_week": "2026-09-14",
+          "kind": "complete_estimate",
+          "volume": 11867500,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 40.2,
+        "max_score": 100,
+        "spread": 0.68,
+        "impact_per_1000": 680,
+        "threshold": 2.0,
+        "spread_points": 40.2,
+        "history_points": 0.0,
+        "percentile": 1.0,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 26,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 85.12,
+          "formation_week": "2026-09-14",
+          "kind": "complete_estimate",
+          "volume": 11867500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 85.92,
+          "formation_week": "2026-09-21",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 42.0,
+        "max_score": 100,
+        "spread": 0.8,
+        "impact_per_1000": 800,
+        "threshold": 2.0,
+        "spread_points": 42.0,
+        "history_points": 0.0,
+        "percentile": 1.0,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 26,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 85.92,
+          "formation_week": "2026-09-21",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "next": {
+          "price": 85.05,
+          "formation_week": "2026-09-28",
+          "kind": "complete_estimate",
+          "volume": 11868000,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 16.9,
+        "max_score": 100,
+        "spread": -0.87,
+        "impact_per_1000": -870,
+        "threshold": 2.0,
+        "spread_points": 16.9,
+        "history_points": 0.0,
+        "percentile": 1.0,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 26,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 85.05,
+          "formation_week": "2026-09-28",
+          "kind": "complete_estimate",
+          "volume": 11868000,
+          "auctions": 5
+        },
+        "next": {
+          "price": 84.3,
+          "formation_week": "2026-10-05",
+          "kind": "complete_estimate",
+          "volume": 10506500,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 21.8,
+        "max_score": 100,
+        "spread": -0.75,
+        "impact_per_1000": -750,
+        "threshold": 2.0,
+        "spread_points": 18.8,
+        "history_points": 3.1,
+        "percentile": 0.9231,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 24,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 84.3,
+          "formation_week": "2026-10-05",
+          "kind": "complete_estimate",
+          "volume": 10506500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 86.37,
+          "formation_week": "2026-10-12",
+          "kind": "complete_estimate",
+          "volume": 11867500,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 66.2,
+        "max_score": 100,
+        "spread": 2.07,
+        "impact_per_1000": 2070,
+        "threshold": 2.0,
+        "spread_points": 60,
+        "history_points": 6.2,
+        "percentile": 0.8462,
+        "history_weeks": 26,
+        "direction": "current_cheaper",
+        "history_lower": 22,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 86.37,
+          "formation_week": "2026-10-12",
+          "kind": "complete_estimate",
+          "volume": 11867500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 85.17,
+          "formation_week": "2026-10-19",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 12.0,
+        "max_score": 100,
+        "spread": -1.2,
+        "impact_per_1000": -1200,
+        "threshold": 2.0,
+        "spread_points": 12.0,
+        "history_points": 0.0,
+        "percentile": 1.0,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 26,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 85.17,
+          "formation_week": "2026-10-19",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "next": {
+          "price": 88.04,
+          "formation_week": "2026-10-26",
+          "kind": "complete_estimate",
+          "volume": 11867500,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 63.1,
+        "max_score": 100,
+        "spread": 2.87,
+        "impact_per_1000": 2870,
+        "threshold": 2.0,
+        "spread_points": 60,
+        "history_points": 3.1,
+        "percentile": 0.9231,
+        "history_weeks": 26,
+        "direction": "current_cheaper",
+        "history_lower": 24,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 88.04,
+          "formation_week": "2026-10-26",
+          "kind": "complete_estimate",
+          "volume": 11867500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 89.5,
+          "formation_week": "2026-11-02",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 51.9,
+        "max_score": 100,
+        "spread": 1.46,
+        "impact_per_1000": 1460,
+        "threshold": 2.0,
+        "spread_points": 51.9,
+        "history_points": 0.0,
+        "percentile": 1.0,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 26,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 89.5,
+          "formation_week": "2026-11-02",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "next": {
+          "price": 88.39,
+          "formation_week": "2026-11-09",
+          "kind": "complete_estimate",
+          "volume": 11867500,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 13.3,
+        "max_score": 100,
+        "spread": -1.11,
+        "impact_per_1000": -1110,
+        "threshold": 2.0,
+        "spread_points": 13.3,
+        "history_points": 0.0,
+        "percentile": 1.0,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 26,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 88.39,
+          "formation_week": "2026-11-09",
+          "kind": "complete_estimate",
+          "volume": 11867500,
+          "auctions": 5
+        },
+        "next": {
+          "price": 84.56,
+          "formation_week": "2026-11-16",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 1.5,
+        "max_score": 100,
+        "spread": -3.83,
+        "impact_per_1000": -3830,
+        "threshold": 2.0,
+        "spread_points": 0,
+        "history_points": 1.5,
+        "percentile": 0.9615,
+        "history_weeks": 26,
+        "direction": "next_cheaper",
+        "history_lower": 25,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 84.56,
+          "formation_week": "2026-11-16",
+          "kind": "complete_estimate",
+          "volume": 9922500,
+          "auctions": 4
+        },
+        "next": {
+          "price": 83.16,
+          "formation_week": "2026-11-23",
+          "kind": "complete_estimate",
+          "volume": 9773000,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 21.3,
+        "max_score": 100,
+        "spread": -1.4,
+        "impact_per_1000": -1400,
+        "threshold": 2.0,
+        "spread_points": 9.0,
+        "history_points": 12.3,
+        "percentile": 0.6923,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 18,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 83.16,
+          "formation_week": "2026-11-23",
+          "kind": "complete_estimate",
+          "volume": 9773000,
+          "auctions": 4
+        },
+        "next": {
+          "price": 84.06,
+          "formation_week": "2026-11-30",
+          "kind": "complete_estimate",
+          "volume": 12017000,
+          "auctions": 4
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 60.4,
+        "max_score": 100,
+        "spread": 0.9,
+        "impact_per_1000": 900,
+        "threshold": 2.0,
+        "spread_points": 43.5,
+        "history_points": 16.9,
+        "percentile": 0.5769,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 15,
+        "history_equal": 0
+      },
+      {
+        "current": {
+          "price": 84.06,
+          "formation_week": "2026-11-30",
+          "kind": "complete_estimate",
+          "volume": 12017000,
+          "auctions": 4
+        },
+        "next": {
+          "price": 82.62,
+          "formation_week": "2026-12-07",
+          "kind": "complete_estimate",
+          "volume": 11863000,
+          "auctions": 5
+        },
+        "mode": "simulation",
+        "actionable": false,
+        "score": 25.3,
+        "max_score": 100,
+        "spread": -1.44,
+        "impact_per_1000": -1440,
+        "threshold": 2.0,
+        "spread_points": 8.4,
+        "history_points": 16.9,
+        "percentile": 0.5769,
+        "history_weeks": 26,
+        "direction": "within_threshold",
+        "history_lower": 15,
+        "history_equal": 0
+      }
+    ]
   },
   "procurement_window": {
     "as_of": "2026-12-13",
@@ -4734,6 +5396,8 @@
     "percentile": 0.5769,
     "history_weeks": 26,
     "direction": "within_threshold",
+    "history_lower": 15,
+    "history_equal": 0,
     "official_source_verified": true,
     "market_source_verified": true,
     "actionable": false
@@ -4768,6 +5432,8 @@
     "percentile": 0.5769,
     "history_weeks": 26,
     "direction": "within_threshold",
+    "history_lower": 15,
+    "history_equal": 0,
     "evidence_as_of": "2026-12-13",
     "actionable": false
   },
