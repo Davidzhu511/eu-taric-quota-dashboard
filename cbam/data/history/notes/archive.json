@@ -1,0 +1,260 @@
+[
+  {
+    "headline": "钢材四季度购证预算参考 €85.61/张，欧委会定价待公布。欧盟 ETS 整体改革未达成一致",
+    "summary": "截至 2026 年 12 月 11 日，四季度 47 场 EEX ETS1 成功拍卖合计 113,869,000 份，按量加权约 €85.61/张。按最新日历仅余 12 月 14 日一场，计划 2,845,500 份。该估值仅供预算，欧委会计划 2027 年 1 月 4 日公布正式季度价。2026 年进口按进口季度定价，改变购买周不会改变单价。",
+    "sources": [
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_Auction_Calendar_24.11.2026.xlsx",
+      "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)",
+      "https://data.consilium.europa.eu/doc/document/PE-67-2026-INIT/en/pdf",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3004(DEA)",
+      "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng",
+      "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/e45c866809e87a47c7c55de18a91f0f8119ae900/cbam/data/current.json",
+      "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/e45c866809e87a47c7c55de18a91f0f8119ae900/scripts/cbam_windows.py"
+    ],
+    "updated_at": "2026-12-13T09:27:12+00:00",
+    "public_data_date": "2026-12-11",
+    "bullets": [
+      "财务可在 12 月 14 日拍卖结果核实后更新预算。11 月 24 日已取消场次剔除。若剩余拍卖按计划足量成交，该场占季度总量约 2.44%，其成交价每相差 €1，季度均价约相差 €0.0244/张（舍入前）。",
+      "12 月 11 日德国拍卖 €81.04、1,544,500 份，令当周加权估值从前四场 €82.86 降至五场 €82.62。12 月 13 日开售前模拟为本期 €84.06、下期 €82.62，下期每千张低 €1,440，未达 €2/张门槛。此差额不适用于 2026 年季度固定价。",
+      "12 月 11 日环境理事会未能就 ETS 整体改革达成一致。钢材报价继续使用现行免费配额调整规则，暂不采用讨论中的延后退出路径。",
+      "另一项 ETS1 市场稳定储备修正案 2026/0085(COD) 于 12 月 11 日获理事会通过，欧洲议会记录为待签署。PE-CONS 67/26 规定在欧盟公报刊登后第 3 日生效，届时储备失效阈值从 4 亿提高到 7 亿份。该变化不会立即向拍卖市场新增 3 亿份配额。",
+      "购证平台授权法案 2026/3004(DEA) 于 12 月 11 日列出提前不反对建议，尚待欧洲议会表决。费用与付款细则待生效文本核实后再计入办理条件。",
+      "评分复核（历史模拟）：用同一快照和 V3 原函数回放 22 组连续完整拍卖周，本期形成周从 2026 年 7 月 6 日至 11 月 30 日。4 组本期便宜至少 €2/张，其中 8 月 31 日和 10 月 19 日两组仅 63.1 分，价差分别为 €2.03 和 €2.87。另有 1 组下期便宜至少 €2/张。价差和总分应分别提示。此为完整周事后比较，未验证当时可办理性或实际节省。"
+    ]
+  },
+  {
+    "headline": "CBAM最终妥协获ENVI批准；ETS1储备修法列入12月11日正式批准议程",
+    "summary": "2026-12-10欧洲议会ENVI批准2025/0419(COD)临时妥协文本，官方PE798.807与理事会16912/26第22(2)条拟修订一致，2027年季度持证计算可用2026年实际排放数据（年度申报前可待核查）。尚需议会全会及理事会正式通过并公报生效。另案ETS1市场稳定储备阈值修法已于12月9日获Coreper批准并列入12月11日环境理事会A项正式批准议程。",
+    "sources": [
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0419(COD)",
+      "https://www.europarl.europa.eu/RegData/commissions/envi/inag/2026/12-09/ENVI_AG(2026)798807_EN.pdf",
+      "https://data.consilium.europa.eu/doc/document/ST-16912-2026-INIT/en/pdf",
+      "https://data.consilium.europa.eu/doc/document/ST-16927-2026-INIT/en/pdf",
+      "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/ets-market-stability-reserve-council-and-parliament-reach-provisional-agreement-on-targeted-amendment/",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    ],
+    "updated_at": "2026-12-11T06:48:32+00:00",
+    "public_data_date": "2026-12-09",
+    "bullets": [
+      "议会Legislative Observatory明确12月10日委员会批准一读机构间谈判妥协，PE798.807原始PDF已交叉核读，拟增加2027年可使用2026年实际嵌入排放数据（包括待核查）的安排，不改变50%比例。未获得正式生效法规前仍按现行第22(2)/(2a)条管理适用季度、数量和资金。",
+      "2026/0085(COD)：理事会文件16927/26（2026-12-10）第1项明确MSR修法已获12月9日Coreper I批准，列12月11日环境理事会A项待正式通过，妥协案注销阈值拟从4亿调至7亿；不相当于立即投放3亿份配额。截至12月11日晨未核实正式通过结果。另案2026/0212(COD)整体ETS改革同日拟议定谈判立场。",
+      "EEX独立核实12月10日场€81.81、2,791,500份；12月7日至10日四场合计10,318,500份，占当周计划11,863,000份86.98%，加权€82.85895（€82.86）。相较本期模拟€84.06，独立复核下一期估值低€1.20/张、每千张低€1200，未达到€2门槛。尚非欧委会周价或看板正式评分；当前百分位57.69%，无办理建议。",
+      "截至德国12月11日晨，仓库日期匹配morning_window证据日期为12-10、仓库最新成交仍为12-09；两次连续应更新工作日的晨间均缺上一交易日，已用EEX补充核查但不代替Actions数据或评分。2026年进口仍按季度固定价，Q4官方价计划2027-01-04公布。"
+    ]
+  },
+  {
+    "headline": "CBAM最终妥协文本：2027年季度持证可采用2026年实际排放数据（含待核查数据）",
+    "summary": "2026-12-09欧盟常驻代表委员会确认2025/0419(COD)最终妥协文本并致函欧洲议会ENVI。文件16912/26第48–49页第1(13)、(13a)项拟修改第22(2)条：2027年季度持证可使用2026年实际排放数据，提交2026年度申报前即使待核查也可使用；仍维持50%比例，最终年度实际排放申报仍须核查。第2条拟于公报发布后第3日生效（第1(13)不属于延期至2028年的条款）；截至本轮未正式通过或生效。",
+    "sources": [
+      "https://data.consilium.europa.eu/doc/document/ST-16912-2026-INIT/en/pdf",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0419(COD)",
+      "https://www.europarl.europa.eu/committees/en/product/product-details/20261202CAN80039",
+      "https://eur-lex.europa.eu/eli/reg/2025/2083/oj/eng",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    ],
+    "updated_at": "2026-12-10T06:50:57+00:00",
+    "public_data_date": "2026-12-08",
+    "bullets": [
+      "现行第22(2)/(2a)条：2027年起按累计进口嵌入排放的至少50%（考虑免费配额调整）持有证书，依未加成默认值或同CN/原产国的上一年度交证记录确定；超过单一质量门槛后下一季度末首次满足。最新妥协方案允许2027年用2026年实际数据（年度申报前可待核查），并非允许任意2027年未核查预测值。具体计算、监控及复审拟由第22(4)条实施法案规定。对钢材进口，有望降低默认值高于实测值造成的临时资金占用，但不得提前按未生效草案减计法定义务。",
+      "第1(13)项还拟自2028年起只计入为该计算年度购买的证书；第1(9)项第17(5a)条拟允许主管机关对财务能力不确定或季度持证未达要求的申报人要求担保。年度交证及资金风险须分开管理。",
+      "第1(12)项第21(1)条拟对仅一场拍卖的周使用该场和最近一次有多场成交的周的清算价格平均；第21(2)条明确下一日历周首个工作日公布价格。新规则正式生效后需复核模型与实施细则；本轮不改模型、代码或工作流。",
+      "第1(11)项第19(2a)条拟规定采用实际排放时主管机关可要求工厂和生产时间追溯；适用时以钢厂质保/生产证明（mill certificate）证明熔炼及浇铸设施。第1(21)项及附件I列出扩围CN清单，原计划2028-01-01生效；距离销售自2028-07-01。两机构仍须正式通过。",
+      "德国日期12月10日：仓库晨间预计算可用（evidence_as_of 2026-12-09，仓库市场数据截至12-08）。EEX原表独立核实12-09波兰场€81.72、1,944,000份，前三场合计7,527,000份、占计划11,863,000份63.45%，加权观察价€83.25，不符合三分之二的模型估值门槛。下一期、价差、评分不得填值；当前模拟价€84.06，百分位57.69%。2026年进口按季度固定价，Q4计划2027-01-04公布。"
+    ]
+  },
+  {
+    "headline": "欧洲议会ENVI支持CBAM免费配额退出延至2038年及出口保护",
+    "summary": "欧洲议会2026-12-07 19:24新闻稿20261204IPR49239确认，ENVI以54票赞成、31票反对、2票弃权通过ETS改革草案（2026/0212(COD)）。支持CBAM相关免费配额到2038年完全退出，退出路径比欧委会原提案更平缓，并拟为出口至无同等碳定价的国家提供最高相当于1.14亿份配额的保护机制。现行法完全退出年份仍为2034，未改变2026/2027当期义务。",
+    "sources": [
+      "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261204IPR49239/20261204IPR49239_en.pdf",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",
+      "https://research.europarl.europa.eu/EPRS_BRI(2026)791491?locale=EN",
+      "https://www.consilium.europa.eu/en/meetings/mpo/2026/12/coreper-i-(373970)/",
+      "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+      "https://data.consilium.europa.eu/doc/document/CM-5336-2026-INIT/en/pdf#page=1",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    ],
+    "updated_at": "2026-12-09T06:52:08+00:00",
+    "public_data_date": "2026-12-08",
+    "bullets": [
+      "2038是CBAM相关免费配额完全退出年份的拟议修改，不是CBAM开征日期或延迟履约；欧委会7月提案本已提出2038年，新的事实为欧洲议会委员会表决以及支持较其更平缓的逐年退出路径，不能视为最终法律。",
+      "若未来修法落实，CBAM数量计算中的免费分配调整可能增加，钢材进口商碳成本增速有望放缓；欧盟出口保护如落实可能改善欧洲钢厂在无同等碳定价第三国的竞争力。官方新闻稿未公布逐年修改系数及出口保护具体适用条件，不能直接测算节省张数、实际金额或当期税率。欧洲议会全会预计2026-12-14至17审议；理事会12-11拟确定谈判立场。",
+      "2026-12-08 Coreper I就ETS改革准备会议，但截至12-09晨未核实其公开决定或更新后的具体附件。2025/0419(COD)下游扩围最终妥协文本拟12-09审议，尚未核实第22(2)/(2a)季度持证规定的正式变化。",
+      "12月9日当日模拟窗口本期€84.06，12月8日EEX拍卖€83.37，12月7日€84.19，两场共5,583,000份，占计划11,863,000份47.06%；两场成交量加权观察值€83.78，不符合模型下一期估值条件；下一期、价差和评分保持null。最早12月10日第四场完成后可能满足估值量条件；当前百分位57.69%。2026年Q4官方季价计划2027-01-04公布。"
+    ]
+  },
+  {
+    "headline": "ETS改革：理事会主席国拟放缓CBAM免费配额退出并引入RECLA",
+    "summary": "2026-12-07理事会文件16578/26（2026/0212(COD)）提出修改工业免费配额、剩余碳泄漏风险支持以及CBAM系数。12月8日拟审议新增措施，12月11日环境理事会拟确定谈判立场；并非正式通过或生效的法律。若最终放缓免费配额退出，对钢材CBAM证书数量及未来碳成本增长路径具有潜在影响。具体逐年系数未核实，目前仍按现行法规核算。",
+    "sources": [
+      "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf#page=1",
+      "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",
+      "https://www.consilium.europa.eu/en/documents/public-register/latest/?page=18",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0419(COD)",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    ],
+    "updated_at": "2026-12-08T06:50:43+00:00",
+    "public_data_date": "2026-12-07",
+    "bullets": [
+      "16578/26第10段：为缓解跨行业修正系数（CSCF）影响，拟追加7500万份工业免费配额，其中1500万份来源于较慢的CBAM免费配额退出；4000万份拟定向支持碳泄漏风险最高的行业。",
+      "第10、15(C)(d)段：拟由工业脱碳银行划拨3000万份配额支持面临风险的部门投资，并引入剩余碳泄漏调整机制RECLA，规模约7000万份，与放缓免费分配退出的7.5%安排相关，文件明确相应调整CBAM系数。7.5%不是CBAM税率减免7.5个百分点；这些拟议配额也不等于即时新增拍卖量。附件ADD1未能读取，不推算逐年系数或吨钢实际金额。",
+      "第13段：2026-12-08常驻代表委员会拟审议CBAM行业剩余碳泄漏风险措施；12月11日环境理事会寻求确定谈判立场。应继续核对最终文本、适用年度以及CBAM免费分配调整方法；在法规修改前不得下调钢材合同预算。未核实第22(2)/(2a)条季度持有义务有任何正式变化。",
+      "另案2025/0419(COD)：12月4日登记文件ST 16646 2026 INIT，12月9日Coreper II拟确认下游商品及反规避最终妥协文本；正文尚不可访问，不能将草案视作生效法规，也不能判断是否调整季度义务。",
+      "12月8日当日模拟窗口本期€84.06；12月7日EEX场€84.19、2,791,500份，仅一场，占当周计划11,863,000份的23.53%，下一期估值、价差及总分均缺项属正常，百分位57.69%。按计划12月9日三场累计约63.45%，尚不足2/3，最早12月10日第四场完成后可满足估值量条件，仍须核实已到期全部场次。2026年Q4官方季价计划2027-01-04公布。"
+    ]
+  },
+  {
+    "headline": "ETS1市场稳定储备修法进入理事会批准准备阶段；周一模拟价差不变",
+    "summary": "2026-12-04理事会秘书处文件16689/26请求常驻代表委员会确认妥协案并建议理事会正式批准；登记会议日期为12月9日。文件不是已经通过的法规。12月4日德国场成交价84.05欧元，11月30日形成周四场完整成交量加权价84.06欧元，与晨间估值同为84.06；12月7日模拟窗口价差仍为0.90欧元/张，未触发门槛。",
+    "sources": [
+      "https://data.consilium.europa.eu/doc/document/ST-16689-2026-INIT/en/pdf",
+      "https://www.consilium.europa.eu/en/documents/public-register/latest/?page=7",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)",
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/ets-market-stability-reserve-council-and-parliament-reach-provisional-agreement-on-targeted-amendment/",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    ],
+    "updated_at": "2026-12-07T06:49:02+00:00",
+    "public_data_date": "2026-12-04",
+    "bullets": [
+      "2026/0085(COD)：欧洲议会于11月24日通过一读立场；12月4日I/A文件16689/26要求常驻代表委员会确认并建议将议会立场（PE-CONS 67/26）列为理事会未来会议A项，文件记载保加利亚拟反对、意大利拟弃权；12月9日为登记会议日期，并非已确认的正式通过或生效日。",
+      "既有妥协案拟把MSR配额注销阈值从4亿提高至7亿，以增强未来供应缓冲；不等于立即增加3亿拍卖配额。不据此调整当前CBAM报价或评分，继续关注正式批准及公报。",
+      "EEX原表：12月4日德国场€84.05、1,548,000张；11月30日形成周四场共12,017,000张，成交量加权价€84.05867，四舍五入€84.06，周内三场预估€84.05995同样四舍五入€84.06。12月7日当日模拟窗口本期€83.16、下一期€84.06，每千张价差€900，评分60.4，百分位57.69%，开售前不可办理。",
+      "2026年进口仍按季度固定价，Q4官方价格计划2027年1月4日发布；不使用模拟周价计算2026年实际负债。"
+    ]
+  },
+  {
+    "headline": "欧盟官方确认CBAM下游扩围临时协议，并明确远程销售拟自2028年7月起由卖方交证",
+    "summary": "理事会和欧委会确认临时协议拟自2028-01-01把417个下游CN税号纳入CBAM，并对已纳入CBAM商品的远程销售拟自2028-07-01由卖方负责交证，不设货值门槛。完整协议与税号将于技术定稿后、正式通过前公布。12月2日开售前模拟本期估值为83.16欧元/张，下一期尚未达到估值条件。",
+    "sources": [
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+      "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://www.eex.com/fileadmin/Global/News/EEX/EEX_Customer_Information/2026/20261124_CI_Adjustment_of_Auction_Calendar.pdf",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/current.json"
+    ],
+    "updated_at": "2026-12-02T06:44:04+00:00",
+    "public_data_date": "2026-11-30",
+    "bullets": [
+      "欧盟理事会公告996/26和欧委会公告IP/26/2634确认2028-01-01拟新增417个下游CN税号。理事会明确双方仍需正式通过，技术定稿后的完整法规及清单会在正式通过前公布。欧委会公告称正式法规将在欧盟官方公报刊登20天后生效，新增税号的适用日期与法规生效日期应分别核对。",
+      "临时协议拟自2028-07-01要求所有远程销售的CBAM覆盖货物交证，不论货值，义务由卖方承担。经营面向欧盟的远程销售业务时，可在签订覆盖该日期的合同时明确由谁承担CBAM成本及数据提供责任。普通钢材进口仍按现行口径管理，具体商品在扩围后的归属应依据届时公布的法规税号。",
+      "欧委会公布此次筛选依据为碳相关成本至少占产品总成本的5%、进口量至少占欧盟该产品市场的10%、相关生产排放至少15万吨CO₂。筛选依据用于解释清单形成，单个产品仍需核对正式CN税号。",
+      "GitHub主分支已更新到2026-11-30的成交数据，状态恢复为ok。采用as_of为2026-12-02的晨间预计算，证据日期保留2026-12-01。本期模拟估值83.16欧元/张，过去26个完整周的百分位为57.69%。EEX原表已独立核实2026-12-01以83.01欧元/吨CO₂成交348.85万份。本周前两场加权价84.13欧元/吨CO₂，合计697.70万份，占计划量58.06%，尚无合格的下一期估值、价差或完整评分。"
+    ]
+  },
+  {
+    "headline": "CBAM购证平台文本明确到账锁价与每张0.05欧元费用，欧盟下游扩围达成临时协议",
+    "summary": "欧委会11月25日通过C(2026) 8367 final，拟要求换价前全款到账，每张另收0.05欧元购证费。文本须经审查并在欧盟官方公报公布后生效，主要条款自2027-02-01适用。据路透社援引理事会声明，12月1日立法方达成下游扩围临时协议，拟自2028-01-01纳入417项下游产品，正式通过和最终税号清单待核。",
+    "sources": [
+      "https://ec.europa.eu/info/law/better-regulation/api/download/090166e5377420f0",
+      "https://data.consilium.europa.eu/doc/document/ST-16474-2026-INIT/en/pdf",
+      "https://www.reuters.com/business/energy/eu-council-parliament-reach-provisional-deal-strengthen-carbon-emissions-scheme-2026-12-01/",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29",
+      "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng/pdf",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/history/2026-11-30.json"
+    ],
+    "updated_at": "2026-12-01T06:50:56+00:00",
+    "public_data_date": "2026-11-27",
+    "bullets": [
+      "欧委会授权条例C(2026) 8367 final于2026-11-25通过，次日以理事会文件16474/26公开登记。截至2026-12-01未核实公报刊登。第27条规定公报刊登日生效，主要条款从2027-02-01适用，第6条平台设立与管理自生效日适用。",
+      "第1、2、3、8、13条规定，在CBAM登记系统提交购证申请（单笔1至99,999张），经共同中央平台以欧元付款。购买日为平台收到已清算全款的自然日。资金在换价日当天或之后到账时，原申请取消，已付款项连同费用退回；平台确认付款后，证书记入申报人账户。财务应在开售前确定审批、欧元付款、到账和登记系统确认流程，并以具体价格切换日及平台营业时间安排支付。",
+      "第15条规定平台销售费每张0.05欧元，即每1,000张增加50欧元。证书单价和平台费在购买申请中分列；2026年进口仍使用对应进口季度固定证价。第4条规定回购通常每进口年度只能申请一次，并明确分批处理；首次年度申报和交证的现行截止日仍为2027-09-30。",
+      "据路透社2026-12-01援引欧盟理事会声明，理事会与欧洲议会就扩大范围和强化反规避达成临时协议，拟自2028-01-01纳入417项下游产品，主要涉及含较多钢铁或铝的加工或装配品。双方仍需正式通过；本轮未核实临时协议的完整CN清单。",
+      "12月1日主分支只能匹配11月30日证据日期的晨间模拟，仍缺两期价格、价差和评分。主分支成交数据截至11月27日。EEX原表已确认11月30日成交348.85万份、清算价85.25欧元/吨CO₂，为本周首场。11月23日起完整周的已核实市场参考为83.16欧元/吨CO₂，下一期尚无符合模型条件的估值。"
+    ]
+  },
+  {
+    "headline": "周五拍卖补全上周成交，11月30日独立复核模拟价差为1.40欧元",
+    "summary": "11月27日德国场以84.31欧元/吨CO₂成交154.80万份，补全上周实际成交。11月16日和23日起两个拍卖周加权清算价分别为84.56和83.16欧元/吨CO₂；对应11月30日开售前模拟的相邻窗口，下一期每千张低1,400欧元，未达到2欧元/张门槛。主分支当日窗口因EEX入口超时暂缺，比较已由EEX拍卖原表、修订日历及11月28日预计算交叉核实。",
+    "sources": [
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_Auction_Calendar_24.11.2026.pdf",
+      "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/history/2026-11-28.json",
+      "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/history/2026-11-30.json",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    ],
+    "updated_at": "2026-11-30T06:42:24+00:00",
+    "public_data_date": "2026-11-27",
+    "bullets": [
+      "2026-11-27德国场按EEX原表以84.31欧元/吨CO₂成交154.80万份。计入后，11月23日起一周四场成交共977.30万份，另有11月24日一场已确认取消，完整周加权清算价由前三场的82.94升至83.16欧元/吨CO₂。",
+      "11月30日当天主分支窗口因EEX入口返回504而未生成价格和总分。历史文件2026-11-28.json中存在as_of为2026-11-30的晨间预计算，证据日期保留2026-11-28，最近实拍日期为2026-11-27。按直接复核的EEX原表和日历，相邻窗口模拟为84.56与83.16欧元/张，下一期低1.40欧元/张，即每千张低1,400欧元。历史预计算总分21.3/100，本期价格百分位69.23%。",
+      "证书尚未开售，模拟差额不影响2026年进口按季度固定价管理。欧委会仍列2027-01-04公布2026年第四季度官方固定价。"
+    ]
+  },
+  {
+    "headline": "11月24日取消场次仍计入计划量，11月27日晨间尚未达到周内估值门槛",
+    "summary": "EEX确认11月26日场次以83.15欧元/吨CO₂成交348.85万份。截至11月26日，本周已有三场成交，合计822.50万份，按看板所用日历计划量1,256.45万份计算为65.46%，仍低于三分之二。按主分支V3口径，11月27日下一期模拟估值、价差及总分暂缺。",
+    "sources": [
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_Auction_Calendar_24.11.2026.pdf",
+      "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/scripts/cbam_windows.py",
+      "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/MODEL_V3.md",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    ],
+    "updated_at": "2026-11-27T06:50:43+00:00",
+    "public_data_date": "2026-11-26",
+    "bullets": [
+      "11月24日EEX拍卖报告显示原计划279.15万份的场次已取消。修订日历仍列该场的原计划量，且纳入11月26日调整后场次计划量348.85万份。看板将取消标记用于核对到期场次，周内成交量分母仍按日历所列计划量求和。",
+      "截至2026-11-26，11月23日、25日和26日三场成交量合计822.50万份，成交量加权清算价82.94欧元/吨CO₂。该均价是已成交拍卖统计。依V3规则，成交量占本周日历计划量的65.46%，尚差约15.13万份才达三分之二门槛，因此周内均价暂未用作下一窗口估值。",
+      "2026-11-27本期模拟估值为84.56欧元/张，形成周为2026-11-16，价格百分位69.23%。11月27日德国场计划154.80万份，须等EEX确认结果后再核完整周。欧委会的2026年第四季度固定价仍定于2027-01-04公布。"
+    ]
+  },
+  {
+    "headline": "欧委会明确挪威、冰岛货物转入欧盟的Y423申报；EEX取消场次配额重新分配",
+    "summary": "欧委会11月24日指引明确，自2027年1月1日起，符合条件的第三国原产货物自挪威或冰岛转入欧盟时可用Y423避免重复CBAM，并明确EORI与当地识别号的匹配要求。11月24日EEX拍卖因技术原因取消，欧洲议会同日通过ETS1市场稳定储备修订的临时协议，仍待理事会正式通过。截至11月25日，购证比较处于模拟，下一窗口暂无合格估值。",
+    "sources": [
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en",
+      "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+      "https://www.eex.com/en/meta/market-messages/detail?cHash=b346b585655e3fe4a0dae0cc4d1eb76e&tx_uomarketmessages_detail%5Baction%5D=show&tx_uomarketmessages_detail%5Bcontroller%5D=Message&tx_uomarketmessages_detail%5Bmessage%5D=13&tx_uomarketmessages_detail%5BreturnPageId%5D=57",
+      "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_Auction_Calendar_24.11.2026.pdf",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://data.europarl.europa.eu/api/v2/meetings/MTG-PL-2026-11-24/decisions?format=application%2Fld%2Bjson",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)",
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/ets-market-stability-reserve-council-and-parliament-reach-provisional-agreement-on-targeted-amendment/",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    ],
+    "updated_at": "2026-11-25T06:47:52+00:00",
+    "public_data_date": "2026-11-23",
+    "bullets": [
+      "欧委会2026-11-24公布的扩围实施指引第7节明确，自2027-01-01起，属于CBAM范围的第三国原产货物如已在挪威或冰岛放行进入自由流通并在首次放行时纳入CBAM，再次在欧盟放行时可免于重复CBAM。欧盟报关申报人须用TARIC代码Y423，申报时应能提供原放行的证明；单纯经停或过境不满足上述条件。",
+      "指引第3至5节明确，自2027-01-01起，在挪威或冰岛设立且向欧盟申报CBAM货物的经营者，应确保当地TIN正确录入欧盟EORI第8项（TCUIN）。首票清关前核对匹配；缺失或不符应联系EORI登记海关。只在挪威或冰岛进口的经营者不因此需要欧盟EORI。",
+      "2026-11-24 EEX更正公告确认，EU ETS1共同拍卖平台场次因技术问题取消，无清算价；原定2,791,500份配额分配给随后四场EU EUA拍卖。修订日历将2026-11-26、11-30、12-01的场次量各调至3,488,500份，12-03调至3,492,000份。",
+      "2026-11-25当天购证窗口为开售前模拟。最近成交日为2026-11-23，清算价83.06欧元/吨CO₂；本期以2026-11-16起的完整周估值84.56欧元/张，价格百分位69.23%。本周只有一场确认成交，尚不满足下一窗口的估值条件，价差、每千张差额和总分缺项。欧委会2026年Q4固定证价仍定于2027-01-04公布。",
+      "2026-11-24欧洲议会以403票赞成、78票反对、146票弃权通过ETS1市场稳定储备的临时协议（2026/0085(COD)）。协议拟将配额失效阈值从4亿提高到7亿；截至2026-11-25未核实理事会正式通过或在欧盟官方公报公布。提高储备阈值本身不会立即增加拍卖量。"
+    ]
+  },
+  {
+    "headline": "中国全国碳市场纳入CBAM抵扣规则，挪威和冰岛自2027年起纳入CBAM",
+    "summary": "(EU) 2026/2498明确第三国碳价如何抵扣CBAM，中国全国碳市场在列，钢厂需准备可认证的实际净缴碳成本凭证。挪威和冰岛自2027-01-01起适用CBAM。11月23日模拟窗口下一期估值较低，2027-02-01开售前暂无可办理窗口。",
+    "sources": [
+      "https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en",
+      "https://publications.europa.eu/resource/cellar/f29af7fa-e188-11f1-aefc-01aa75ed71a1.0006.01/DOC_1",
+      "https://taxation-customs.ec.europa.eu/news/extension-cbam-iceland-and-norway-2026-11-18_en",
+      "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng/pdf",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+    ],
+    "updated_at": "2026-11-23T06:48:08+00:00",
+    "public_data_date": "2026-11-20",
+    "bullets": [
+      "欧委会实施条例 (EU) 2026/2498 于2026-11-16公布、2026-11-19生效，适用于2026-01-01起的义务。附件II列入中国全国碳排放权交易体系，并列明免费配额和履约责任上限。使用经核查实际排放时，企业实际净缴碳成本须与申报货物的隐含排放对应，按规定扣除适用减免并由合格独立人员认证；采用默认排放值时，抵扣仅可按欧委会适用的默认碳价申报。本轮未核实适用的中国默认碳价。",
+      "第7条以进口年度欧委会年度参考证书价把第三国碳价换算为减交张数。2026和2027报告期，相关活动范围内已有CBAM资质的核查员可依第11条承担碳价认证。拟申报实际碳成本抵扣的钢厂应留存并核对同一报告期的配额分配、付费采购及履约凭证，供授权申报人办理首次申报（截止2027-09-30）。",
+      "欧洲经济区联合委员会第283/2026号决定于2026-11-18生效。自2027-01-01起，挪威和冰岛境内进口适用CBAM；适用产品的每进口商年度50吨门槛在欧盟、挪威、冰岛海关领土合并计算，申报人授权相互承认。涉及这些目的地的进口商应在首票清关前确认申报人资格和当地税号（TIN）。",
+      "2026-11-23周一晨间窗口为开售前模拟，计算证据日期为2026-11-22。EEX原始报告最后拍卖日为2026-11-20，德国场成交价为80.60欧元/吨CO₂、成交154.8万。两完整周成交量加权估值为88.39和84.56欧元/张，下一期低3.83欧元/张，即每千张模拟差额3,830欧元，达到2欧元门槛；模型评分1.5/100，当前价百分位96.15%。欧委会尚无可办理的周价，证书2027-02-01起开售。"
+    ]
+  }
+]

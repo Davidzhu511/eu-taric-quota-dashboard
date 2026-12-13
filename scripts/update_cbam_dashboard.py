@@ -20,7 +20,7 @@ from urllib.parse import urljoin, urlsplit
 from zoneinfo import ZoneInfo
 from zipfile import BadZipFile
 
-from cbam_windows import SALES_START, build_window, calendar_days, mark_weeks, official_weeks, project_morning
+from cbam_windows import SALES_START, build_window, calendar_days, mark_weeks, official_weeks, project_morning, replay_pairs
 from typing import Any, Iterable
 
 import requests
@@ -415,6 +415,7 @@ def main() -> int:
     quarterly, official, ec_ok = fetch_commission(today, previous, errors)
     agg = aggregate_auctions(auctions)
     mark_weeks(agg["weekly"], auctions, calendars, cancelled, due.isoformat())
+    agg["replay"] = replay_pairs(agg["weekly"])
     window = build_window(today, agg["weekly"], official, fresh and calendar_ok, calendars)
     if today >= SALES_START and window["current"] is None:
         errors.append("No unambiguous, in-force Commission weekly price for today")

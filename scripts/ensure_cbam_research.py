@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import math
+from urllib.parse import urlsplit
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -123,10 +124,36 @@ def create_fallback(current: dict, now: datetime) -> dict:
     return result
 
 
+def archive_note(note: dict, now: datetime, path: Path) -> None:
+    """Keep public, dated V3 notes apart from the potentially short-lived market snapshot."""
+    meta = note.get("meta") or {}
+    stamp = utc_timestamp(meta.get("updated_at"))
+    sources = note.get("sources")
+    if (meta.get("status") != "research_note" or note.get("overlay_score") is not None
+            or not meta.get("research_completed") or not stamp or stamp > now
+            or not meta.get("public_data_date") or not note.get("headline") or not note.get("summary")
+            or not isinstance(sources, list) or not sources
+            or not all(isinstance(s, str) and urlsplit(s).scheme == "https" and urlsplit(s).hostname for s in sources)):
+        return
+    entry = {k: note[k] for k in ("headline", "summary", "sources")}
+    entry.update(updated_at=meta["updated_at"], public_data_date=meta["public_data_date"],
+                 bullets=note.get("bullets", []))
+    entries = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    if not isinstance(entries, list):
+        raise ValueError("Invalid CBAM research archive")
+    if entry in entries:
+        return
+    entries.append(entry)
+    entries.sort(key=lambda e: utc_timestamp(e["updated_at"]), reverse=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def main() -> None:
     now = datetime.now(timezone.utc)
     current = read_json(CURRENT)
     previous = read_json(RESEARCH) if RESEARCH.exists() else {}
+    archive_note(previous, now, RESEARCH.parent / "history" / "notes" / "archive.json")
     if valid_same_day_research(previous, current, now):
         print("CBAM research: preserving independently verified same-day overlay")
         return

@@ -1,201 +1,202 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="light" />
-  <meta name="theme-color" content="#f4efe3" />
-  <title>EUA / CBAM 采购决策看板</title>
-  <link rel="stylesheet" href="style.css" />
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; form-action 'none'; base-uri 'none';">
+<title>CBAM · 钢材碳成本与购证判断</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-  <header class="topbar">
-    <div>
-      <div class="eyebrow">欧盟碳成本采购管理</div>
-      <h1>EUA / CBAM 采购决策看板</h1>
-      <p>比较当前和下一适用期的证书价格，跟踪拍卖、履约期限和采购成本。</p>
-    </div>
-    <div class="header-actions">
-      <a href="../" class="button ghost">返回钢铁配额看板</a>
-      <button id="refreshBtn" class="button">刷新数据</button>
-    </div>
-  </header>
+<header>
+<div class="nav"><span class="brand">CBAM</span><h1>钢材碳成本与购证判断</h1></div>
+<div class="nav"><a href="../">钢铁配额看板</a><button type="button" class="flat" id="refreshBtn">刷新数据</button></div>
+</header>
+<main>
+<nav class="jump" aria-label="看板章节">
+<a href="#budget">吨钢成本</a><a href="#decision">购证理由</a><a href="#decision-path">50% 持证与缺口</a><a href="#quote">报价测算</a><a href="#review">历史复盘</a><a href="#policy">法规与研究</a>
+</nav>
+<section class="hero">
+<div aria-live="polite">
+<div class="eyebrow"><span class="dot"></span><span id="status">正在核对窗口</span></div>
+<h2 id="action">正在读取公开数据…</h2><p id="reason">核对德国日期、拍卖及欧委会价格。</p>
+</div>
+<aside aria-label="下一步" id="milestones"></aside>
+</section>
+<div class="lineage"><span id="dates">—</span><span id="quality">—</span></div>
+<div id="errors" role="status"></div>
+<noscript>启用 JavaScript 后可核对价格、评分和台账。当前无法给出购证意见。</noscript>
+<section class="twins">
+<article class="card price-bucket-guide" id="budget">
+<div class="top"><h2>每吨钢材要计多少碳成本？</h2><span class="tag">2026 进口 · 季度固定价</span></div>
+<p class="subhead">选择货物进口季度。2027 年购买用于这些货物的证书，仍按进口季度定价。</p>
+<div id="official-2026-prices" class="bucket-grid" role="group" aria-label="证书单价，欧元每张">
+<button data-q="0" aria-pressed="false">一季度<b>—</b><span>核验中</span></button>
+<button data-q="1" aria-pressed="false">二季度<b>—</b><span>核验中</span></button>
+<button data-q="2" aria-pressed="false">三季度<b>—</b><span>核验中</span></button>
+<button data-q="3" aria-pressed="false">四季度<b>—</b><span>核验中</span></button>
+</div>
+<div class="note" id="qnote"></div>
+<div class="divider"></div>
+<div class="row"><h3>每吨证书成本</h3><span class="tag gold" id="qflag">假设用量</span></div>
+<div aria-live="polite"><div class="cost"><strong class="big" id="unit">—</strong><span> / 吨钢</span></div><div id="unitEq"></div></div>
+<div class="slide"><label for="intensity">假设净需证量</label><input id="intensity" type="range" min="0" max="500" step="1" value="10"><output id="quantity" for="intensity">0.10 张/吨</output></div>
+<p class="foot">拖动试算。净需证量为已考虑免费配额调整及可认定境外碳价减免后的假设值。关税、运费和平台费另计。</p>
+<div class="explain"><b>净需证量的影响　</b><span id="sensitivity"></span> <span id="delta"></span></div>
+<details><summary>怎样从钢厂资料核到每吨净需证量？</summary>
+<p><b>合规</b>　先核适用范围、年度门槛和申报人。按进口季度、CN 编码、原产地、生产设施和工艺路线匹配净重及单位嵌入排放，区分经核查的实际值与适用默认值。</p>
+<p><b>采购</b>　向供应商索取排放资料和与货物对应的证明。按适用基准核算免费配额调整。主张境外实缴碳价减免时，核对支付、补偿及独立认证，避免重复扣减。使用默认排放值时，仅可按符合条件的年度默认碳价申请。</p>
+<p><b>财务</b>　同口径核定净交证数 ÷ 对应吨数 = 每吨净需证量。不同季度分开计价。缺少台账时只显示敏感度。季末持证比例与吨钢费用分开计算。</p>
+</details>
 
-  <main>
-    <section class="status-strip">
-      <div><span>数据日期</span><strong id="dataDate">—</strong></div>
-      <div><span>最近更新</span><strong id="checkedAt">—</strong></div>
-      <div><span>数据状态</span><strong id="dataStatus">—</strong></div>
-      <div><span>模型版本</span><strong id="modelVersion">—</strong></div>
-    </section>
+<details id="pricing-rules"><summary>固定价示例与季度估值来源</summary>
+<p>以一季度进口、假设应交 1,000 张为例。<span id="example2026Price"></span> <b id="example2026Cost"></b>。张数与钢材吨数须分别核定。</p>
+<p id="qEvidence"></p>
+<div id="lastBox" hidden><div class="slide"><label for="finalAuction">假设末场价</label><input id="finalAuction" min="40" max="150" step="0.5" type="range" value="80"><output id="last" for="finalAuction">€80.00</output></div><p id="sensiOut"></p></div>
+<p><a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en">欧委会正式价格表</a> · <a href="https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng">定价实施条例</a></p></details>
+</article>
+<article class="card" id="decision">
+<div class="top"><h2>本期有价格优势吗？</h2><span id="mode" class="tag gold">待核对</span></div>
+<p class="subhead" id="evidence"></p>
+<div class="quotes">
+<div><small>本期 / 张</small><strong id="p">—</strong><small id="pw"></small></div>
+<span class="arrow" aria-hidden="true">→</span>
+<div><small>下期 / 张</small><strong id="n">—</strong><small id="nw"></small></div>
+<div class="effect"><small id="cheaper">每 1,000 张</small><strong id="impact">—</strong><small id="spread"></small></div>
+</div>
+<div class="call" id="call"><strong id="headline">等待相邻价格</strong><span id="why"></span></div>
+<div class="row"><a class="small" href="#decision-path">先查履约缺口 ↓</a><span class="small">分数只表示本期价格吸引力</span></div>
+<div class="metric"><div><strong class="big" id="total">—</strong><small> / 100</small></div>
+<div class="scale"><div class="row"><b>本期价格评分</b><span>65 分起复核</span></div>
+<div class="bar" aria-hidden="true"><i id="b1"></i><i id="b2"></i><em></em></div>
+<div class="markers"><span><i class="dot"></i>价差 <b id="sp">—</b> / 60</span><span><i class="dot"></i>历史 <b id="hp">—</b> / 40</span></div></div></div>
+<div class="checks">
+<div class="check"><b>价差提醒</b><span id="spreadCheck">—</span><span class="state gray" id="sprTag">待核</span></div>
+<div class="check"><b>总分复核</b><span id="scoreCheck">—</span><span class="state gray" id="scTag">待核</span></div>
+<div class="check"><b>半年低价</b><span id="pctCheck">—</span><span class="state gray" id="pctTag">待核</span></div>
+</div>
+<div class="explain"><b>得分怎么算？</b><div id="spreadEq"></div><div id="historyEq"></div><div class="foot" id="histText"></div></div>
+<details><summary>为什么这么评？展开报价来源、换价日和公式</summary>
+<p id="proof"></p><p id="latest"></p><p id="switchDate"></p>
+<p>下期减本期，正值表示本期较便宜。门槛取 €2 和本期价的 2% 中较高者。差价为零得 30 分，本期便宜一个门槛得满 60 分，反向达到门槛得 0 分。达到门槛可独立提醒。</p>
+<p>本期价比形成周以前 26 个完整拍卖周越低，得分越高。同价按半数计。总分以两项未舍入得分相加后取一位小数。缺必要数据就留空。65 分和最低 20% 属于复核条件，权重是业务参数，无法预测涨跌概率。</p>
+<p><b>为什么提前或等待？</b> 先排除履约缺口。仅当价差、总分或半年低位任一达标且本期确实较低，才评估提前。下期较低须达到价差门槛才评估延后。价格优势还要覆盖调整的资金和办理成本。两期价格相同或净收益不为正时，维持计划。</p>
+<p>开售前仅模拟。开售后须核对当天有效的官方价、换价日、平台时限和到账。下期为估值时只比较情景。法定缺口优先于所有分数。</p>
+</details>
+</article></section>
 
-    <section class="grid kpis" aria-label="相邻购证窗口">
-      <article class="card accent"><div class="label" id="currentLabel">当前有效官方价</div><div class="value" id="currentPrice">—</div><div class="sub" id="currentPeriod">—</div></article>
-      <article class="card"><div class="label">下一适用期价格</div><div class="value" id="nextPrice">—</div><div class="sub" id="nextPeriod">—</div></article>
-      <article class="card"><div class="label">下一期减本期 · 欧元/张</div><div class="value" id="spread">—</div><div class="sub" id="unitImpact">—</div></article>
-      <article class="card"><div class="label">下一次换价日</div><div class="value window-date" id="switchDate">—</div><div class="sub" id="lastDay">以欧委会工作日及正式适用期核对</div></article>
-    </section>
+<section class="card entry" id="decision-path">
+<div class="top"><h2>季末至少持有 50%，基数是什么？</h2><a class="small" href="https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng">条例第 2a、22、31 条及附件 VII ↗</a></div>
+<p class="formula">季末可计入余额（张） ≥ 50% × 调整后的年内累计嵌入排放量（tCO₂e）</p>
+<p>自 2027 年起，授权申报人要把<strong>当年 1 月 1 日至该季末累计进口的全部适用货物</strong>按法定方法核算嵌入排放，计入免费配额调整后，再取 50%。1 张证书对应 1 吨 CO₂ 当量。已持有的合格证书可以计入，无需每个季度重新购买累计量的一半。</p>
+<div class="rules">
+<div><span class="tag blue">① 先看进口净重</span><h3>50 吨决定门槛</h3><p>同一进口商在同一日历年按全部适用 CN 编码合计净重。超过 50 吨，全年适用进口均纳入，包括之前的 50 吨。电力、氢不适用此项豁免。</p><p>第 22(2a) 条要求在超限季度的下一季度末前履行。例如 2027 年一季度首次超过门槛，首次节点为 6 月 30 日，核对 1–6 月累计量。</p></div>
+<div><span class="tag blue">② 再核累计排放</span><h3>50% 决定最低持仓</h3><p>第 22(2) 条允许用附件 IV 第 4.1 点<strong>不加成的默认值</strong>，或满足同一 CN 编码、原产国与上一日历年所提交申报相符等条件时，参照相应既往交证数。两种口径都要考虑第 31 条免费配额调整，避免重复扣减。</p><p>不直接套用钢材吨数、合同分担比例、本季新增量或年度境外碳价抵减后的金额。</p></div>
+<div><span class="tag blue">③ 最后核实际缺口</span><h3>示例 · 还差 80 张</h3>
+<dl class="math"><dt>累计默认排放（无加成）</dt><dd>2,000 tCO₂e</dd><dt>适用免费配额调整</dt><dd>−1,400 tCO₂e</dd><dt>调整后累计基数</dt><dd>600 tCO₂e</dd><dt>600 × 50%</dt><dd>300 张</dd><dt>可计入账户余额</dt><dd>−220 张</dd><dt>需补足</dt><dd>80 张</dd></dl>
+<p>以上均为教学假设。年度最终交证按全年申报另核，不把 50% 当成最终税率。</p></div>
+</div>
+<details id="private">
+<summary>核对我的履约台账与付款期限　·　仅本机计算</summary>
+<p>如尚未开售，输入只用于模拟。每次只核对同一申报人、同一义务、同一检查日。不同年度不得重复计入余额。切换检查口径将清空原输入。仅使用已核实的登记数据。</p>
+<form id="ledger" autocomplete="off">
+<div class="fields">
+<label>检查项目<select id="scope"><option value="">请选择义务</option><option value="fixed">2026 进口 · 年度交证</option><option value="quarter">2027 起 · 当年季末持证</option><option value="annual">2027 起 · 年度交证</option></select></label>
+<label id="yearField" hidden>进口年度<select id="year"></select></label>
+<label class="seasonal" hidden>本年首次超过门槛<select id="cross"><option value="">待核实</option><option value="notyet">尚未超过</option><option value="1">第一季度</option><option value="2">第二季度</option><option value="3">第三季度</option><option value="4">第四季度 · 跨年核实</option><option value="confirmed">其他情形 · 已向主管机关确认适用</option></select></label>
+<label class="seasonal" hidden>本次检查季度<select id="quarter"><option value="1">一季度末</option><option value="2">二季度末</option><option value="3">三季度末</option><option value="4">四季度末</option></select></label>
+<label class="seasonal" hidden>已核实的法定计算方法<select id="method"><option value="">待核实</option><option value="default">无加成默认值</option><option value="prior">符合条件的既往交证口径</option></select></label>
+<label class="seasonal" hidden>调整后累计基数（tCO₂e，可选）<input type="number" step="any" min="0" id="basis" placeholder="已计入免费配额调整"></label>
+</div>
+<p class="formula" id="dueText"></p>
+<div class="fields">
+<label><span id="targetLabel">登记口径应持或应交（张）</span><input id="requiredQty" type="number" step="1" min="0"></label>
+<label>核实可计入余额（张）<input id="heldQty" type="number" step="1" min="0"></label>
+<label class="weeklyOnly" hidden>履约以外可调需求（张）<input id="flexQty" type="number" step="1" min="0"></label>
+<label class="weeklyOnly" hidden>调整增量成本（€/张）<input id="cost" type="number" step="any" min="0" placeholder="资金与办理费用差"></label>
+<label class="weeklyOnly" hidden>本期最晚付款日（德国）<input id="cutoff" type="date"></label>
+</div>
+<label class="tick"><input id="verified" type="checkbox">已核对台账、适用期、申报人、所需张数和余额，已排除其他义务占用。</label>
+<label class="tick weeklyOnly" hidden><input id="timing" type="checkbox">已核对官方价、平台具体截止时刻和到账条件，目前仍能办理，两期均可在期限前到账。</label>
+<div class="row"><button id="clear" type="button" class="flat">清空本地输入</button><small>输入不上传、不持久保存。改动后请重新确认。</small></div>
+</form>
+<div class="explain" aria-live="polite"><b id="ledgerTitle">缺口待核实</b><div id="ledgerText"></div><div id="flexImpact"></div></div>
+</details>
+</section>
+<section class="card entry" id="quote">
+<div class="top"><h2>钢材报价与资金情景</h2><span class="tag gold">本机假设 · 不计入台账</span></div>
+<p class="subhead">输入每吨钢材在相同进口年度下的净需证量，分别比较实测和默认情景。各项费率、免费配额和减免须独立核实。</p>
+<div class="fields">
+<label>报价对应的证书价格<select id="quoteSource"><option value="quarter">使用上方 2026 进口季度</option><option value="now">使用当日官方周价</option><option value="custom">自设远期情景价</option></select></label>
+<label>情景单价（€/张）<input id="customPrice" min="0" step="any" type="number" placeholder="选择自设价格时生效" disabled></label>
+<label>示例产品组<select id="category"><option>1A</option><option>2</option><option>4A</option><option>4B</option><option>其他钢材</option></select></label>
+</div>
+<p id="quotePrice"></p>
+<div class="tablewrap"><table class="comparison">
+<thead><tr><th>情景</th><th>CN 编码</th><th>工艺路线</th><th>实测口径<br>净张/吨</th><th>默认口径<br>净张/吨</th><th>实测成本<br>€/吨</th><th>默认成本<br>€/吨</th><th>默认减实测<br>€/吨</th></tr></thead>
+<tbody id="products"></tbody>
+</table></div>
+<p>适用 CN、原产地、设施及路线应逐项查证。编码和工艺仅作本机标签，页面不会自动匹配基准。使用默认排放时，只有符合条件的年度默认碳价可用于抵减。不得把季度无加成的默认值直接套入年度申报。</p>
+<details><summary>配额关税、碳成本和其他到货费用合计</summary>
+<div class="fields">
+<label>证书成本来源<select id="scenario"><option>A · 实测</option><option>A · 默认</option><option>B · 实测</option><option>B · 默认</option></select></label>
+<label>完税价格（€/吨）<input id="customs" type="number" min="0" step="any"></label>
+<label>配额关税率（%）<input id="duty" type="number" min="0" max="100" step="any" placeholder="按本票或假设填写"></label>
+<label>完税价以外其他费用（€/吨）<input id="other" type="number" min="0" step="any" placeholder="无则填 0"></label>
+</div>
+<div class="explain" id="landed">等待成本与税率。</div>
+<p id="quotaRef"></p>
+<p>历史分配仅适用于对应申报日、配额号和获配批次。不可直接套用作新货税率。其他费用可含尚未计入的运费、反倾销税、反补贴税等，避免重复。<a href="../#quarterly-summary">核对配额原始证据 ↗</a></p>
+</details>
+<details><summary>2027–2034 年免费配额变化对吨钢成本的影响</summary>
+<p>敏感度演练，假设所有年份单价、单位排放和调整前适用基准均相同。免费配额因子只乘基准项，不能直接把排放量乘以退出比例。简化模型不含境外碳价抵减、复杂前体拆分或额外费用。基准项应先计入适用的跨行业修正等因素。</p>
+<div class="fields"><label>固定假设单价（€/张）<input id="fp" type="number" min="0" step="any" placeholder="输入假设价格"></label><label>单位嵌入排放（tCO₂e/吨）<input id="emission" type="number" min="0" step="any"></label><label>乘因子前的基准项（tCO₂e/吨）<input id="benchmark" type="number" min="0" step="any"></label></div>
+<p>情景净需证量 = max(0，单位嵌入排放 − 基准项 × 当年因子)。<a href="https://eur-lex.europa.eu/eli/dir/2023/959/oj/eng">现行 ETS 第 10a(1a) 条</a> · <a href="https://eur-lex.europa.eu/eli/reg_impl/2025/2620/oj/eng">免费配额调整规则</a>。2026 年 12 月 13 日核对，远期情景须按生效修订重新核验。</p>
+<table><thead><tr><th>年度</th><th>保留因子</th><th>净张/吨</th><th>成本/吨</th></tr></thead><tbody id="forecast"></tbody></table>
+</details>
+</section>
 
-    <section class="grid two-col">
-      <article class="card decision-card">
-        <div class="section-head"><h2>购证窗口</h2><div class="score-wrap"><div id="scoreGauge" class="score-gauge"><span id="totalScore">—</span></div><small id="scoreScale">窗口评分 / 100</small></div></div>
-        <div id="stanceBadge" class="badge neutral">正在读取</div>
-        <h3 id="analysisHeadline">正在读取数据…</h3>
-        <ul id="analysisBullets" class="analysis-list"></ul>
-        <p class="fineprint">换价差达 €2/张或本期价的 2% 中较高者，可单独触发提醒。总分达 65 或价位进入历史最低 20% 时，复核可择时需求。</p>
-      </article>
-      <article class="card"><h2>申报人台账测算</h2>
-        <p class="muted">填写同一申报人、同一义务年度已核实的张数。输入仅在当前页面计算。</p>
-        <div class="ledger">
-          <label>季末法定应持有量<input id="requiredQty" type="number" min="0" step="1" placeholder="张"></label>
-          <label>可计入的账户余额<input id="heldQty" type="number" min="0" step="1" placeholder="张"></label>
-          <div>法定缺口 <strong id="shortfall">待核对</strong></div>
-          <label>满足履约后可前后调整的数量<input id="flexQty" type="number" min="0" step="1" placeholder="张"></label>
-          <div>换至下一期的成本差 <strong id="flexImpact">待核对</strong></div>
-        </div>
-      </article>
-    </section>
+<section class="card entry" id="review">
+<div class="top"><h2>历史回放 · 价差和总分各自能提醒什么？</h2><span class="tag gray">完整周事后模拟</span></div>
+<p class="subhead" id="replayText"></p>
+<div class="tablewrap"><table class="replay">
+<thead><tr><th>本期形成周</th><th>本期 → 下期</th><th>每 1,000 张价格差</th><th>评分</th><th>复核原因</th><th>分数</th></tr></thead>
+<tbody id="replay"></tbody></table></div>
+<div class="row"><label for="case" class="mini">回看任意相邻完整周 <select id="case"></select></label></div>
+<div class="explain" id="caseText"></div>
+<p>回放只解释当时形成的相邻价格，无法证明当时能按该价格办理。回放不改变今天的判断。</p>
+<details><summary>私下复盘 · 对比同量等额分批基准</summary>
+<p>按同一义务、同一数量与期限，基准按预先确定的分批计划计算，双方使用相同费用口径。仅在已核实两种方案均按期足额、费用可核对后比较。</p>
+<div class="fields"><label>核实实际总成本（€）<input id="actualTotal" type="number" step="any" min="0"></label><label>等额分批总成本（€）<input id="baseline" type="number" step="any" min="0"></label></div>
+<label class="tick"><input id="backtested" type="checkbox">两种方案的张数、期限、费用口径和按期足额均已核实</label>
+<div class="explain" id="performance"></div>
+</details>
+<details><summary>近 52 个拍卖周的参考价、拍卖计划及传导机制</summary>
+<p>按 EEX EU ETS1 成功拍卖清算价和成交量加权。折线只显示已核实的完整周。EUA 属于交易配额，CBAM 证书用于履约。期货、供需和能源会影响拍卖预期，均不直接加入评分。</p>
+<div id="weeklyChart" class="chart" aria-label="每周拍卖加权均价"></div><p id="supplyCards"></p>
+<small><a href="./RELATIONSHIP_NOTES.md">查看价格传导说明</a></small>
+</details></section>
+<section class="card entry" id="policy">
+<div class="top"><h2>近期研究与法规档案</h2><span id="researchStatus" class="tag gray"></span></div>
+<div id="note"></div>
+<details><summary>查阅以往公开研究与原文链接</summary><p>按核验时点保留，历史提案和市场价不能代替当前生效规则。</p><div id="archive"></div></details>
+</section>
+<section class="card entry">
+<div class="top"><h2>规则对照 · 各项影响</h2><span class="small">核对至 2026 年 12 月 13 日</span></div>
+<div class="tablewrap"><table class="policies"><thead><tr><th>影响项目</th><th>法律状态</th><th>业务处理</th><th>原文与进展</th></tr></thead><tbody>
+<tr><td>吨钢净需证量</td><td><span class="tag">现行规则</span></td><td>核对生产路线、适用基准、免费配额调整和境外碳价证据。核减体现在交证张数中，避免重复扣款。</td><td><a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en">实施法规清单</a> · <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/2498/oj/eng">2026/2498</a></td></tr>
+<tr><td>2027 季末资金</td><td><span class="tag gold">妥协文本待通过</span></td><td>12 月 10 日议会环境委员会批准妥协文本。拟允许在提交 2026 年度申报前，以待核查的 2026 实际排放数据计算 2027 季度要求。另拟调整单场拍卖周的定价。暂不切换算法。</td><td><a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0419(COD)">程序状态</a> · <a href="https://data.consilium.europa.eu/doc/document/ST-16912-2026-INIT/en/pdf#page=48">第 48–49 页</a></td></tr>
+<tr><td>购证费用与付款</td><td><span class="tag gold">待议会表决</span></td><td>12 月 11 日已有提前不反对建议。平台费和付款时限留待生效规则核实，报价时单独列项。</td><td><a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3004(DEA)">2026/3004(DEA)</a></td></tr>
+<tr><td>远期钢材报价</td><td><span class="tag gray">整体改革未达成一致</span></td><td>12 月 11 日环境理事会未就 ETS 整体改革达成一致。继续用现行规则核算，暂不采用讨论中的免费配额延后退出路径。</td><td><a href="https://www.consilium.europa.eu/en/meetings/env/2026/12/11/">理事会结果</a></td></tr>
+<tr><td>拍卖供给</td><td><span class="tag blue">理事会通过，待签署</span></td><td>市场稳定储备修正案另行通过。按文本，公报刊登后第 3 日，储备失效阈值由 4 亿增至 7 亿份。不会立即增加 3 亿份拍卖供应，暂不调整评分。</td><td><a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)">程序状态</a> · <a href="https://data.consilium.europa.eu/doc/document/PE-67-2026-INIT/en/pdf#page=6">条文</a></td></tr>
+</tbody></table></div>
+</section>
 
-    <section class="card price-bucket-guide" id="pricing-rules" aria-labelledby="pricingRulesTitle">
-      <div class="section-head">
-        <div>
-          <div class="eyebrow">购证价格规则 · 2027年实际购买时</div>
-          <h2 id="pricingRulesTitle">2027年买CBAM证书，到底按哪一年的价格？</h2>
-          <p class="muted">关键不只是购买日期，而是<strong>证书对应哪一年度的进口排放义务</strong>。2026进口和2027进口必须分开管理。</p>
-        </div>
-      </div>
-      <div class="bucket-grid">
-        <article class="bucket-tile fixed-bucket">
-          <div class="bucket-top"><span class="bucket-year">用于2026年进口义务</span><span class="badge fixed">按进口季度固定价</span></div>
-          <div class="bucket-equation"><span>2027年购买</span><span aria-hidden="true">→</span><strong>适用2026年进口季度价格</strong></div>
-          <p>2026年共有四个季度官方价格。2027年2月起购买用于结算2026年进口货物排放的证书，按货物<strong>在2026年进口的季度</strong>确定价格，不能通过选择2027年不同购买周重新定价。</p>
-          <a class="bucket-link" href="#official-2026-prices">查看2026年四个季度的官方价格 ↓</a>
-        </article>
-        <article class="bucket-tile weekly-bucket">
-          <div class="bucket-top"><span class="bucket-year">用于2027年及以后当年进口义务</span><span class="badge live">按购买时适用周价</span></div>
-          <div class="bucket-equation"><span>2027年购买</span><span aria-hidden="true">→</span><strong>适用该购买期间的官方周度价格</strong></div>
-          <p>欧盟委员会从2027年起按周计算并公布CBAM证书价格。用于2027年当年进口义务的正常购证，选择不同周购买可能产生不同成本，才需要结合市场行情进行择时。</p>
-          <p class="bucket-small">举例：同样购买1,000张，假设某周单价为€80，成本为€80,000；另一周单价为€95，成本为€95,000。<strong>以上是假设价格，不是实时报价。</strong></p>
-        </article>
-      </div>
-      <div class="bucket-example">
-        <div>
-          <div class="eyebrow">固定价计算示例</div>
-          <strong>2026年第一季度进口，核定需购买1,000张证书</strong>
-          <p>2027年不论在哪一周购买，均按2026年第一季度官方单价计算（不考虑其他交易费用）。</p>
-        </div>
-        <div class="bucket-example-result">
-          <span id="example2026Price">正在读取第一季度官方价格…</span>
-          <strong id="example2026Cost">—</strong>
-          <small>假设已核定需要1,000张证书；不是指进口1,000吨钢材</small>
-        </div>
-      </div>
-      <p class="fineprint bucket-guide-footnote">首次开始销售CBAM证书的安排为2027年2月；2026年度的首次申报与交证截止日为2027年9月30日。价格示例仅解释计价方法，实际应购证数量须按CBAM排放和法定调整规则核算。依据：<a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en" target="_blank" rel="noopener noreferrer">欧委会官方价格表</a>、<a href="https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng" target="_blank" rel="noopener noreferrer">实施条例(EU) 2025/2548</a>。</p>
-    </section>
-
-    <section class="card chart-card">
-      <div class="section-head">
-        <div>
-          <h2>每周CBAM参考价格走势</h2>
-          <p class="muted">按EEX EUA一级拍卖清算价 × 拍卖量加权。2027年起，欧委会CBAM周度价格采用同类底层拍卖数据。</p>
-        </div>
-        <div class="legend"><span class="dot"></span> 周度拍卖加权均价</div>
-      </div>
-      <div id="weeklyChart" class="chart" aria-label="CBAM周度参考价格走势图"></div>
-    </section>
-
-    <section class="card relationship-card">
-      <div class="section-head">
-        <div>
-          <div class="eyebrow">价格传导机制</div>
-          <h2>CBAM 与 EU ETS 到底是什么关系？</h2>
-          <p class="muted">CBAM证书不是EUA，但CBAM的价格锚直接来自EU ETS一级拍卖。</p>
-        </div>
-      </div>
-
-      <div class="flow">
-        <div class="flow-box"><strong>EU ETS基本面</strong><span>总量上限（Cap）· MSR · 拍卖供应 · 能源价格 · 电力与工业排放 · 天气与可再生能源 · 政策预期</span></div>
-        <div class="arrow">↓</div>
-        <div class="flow-row">
-          <div class="flow-box"><strong>EUA二级市场</strong><span>现货、期货、套保与金融持仓承担主要价格发现功能</span></div>
-          <div class="double-arrow">⇄</div>
-          <div class="flow-box"><strong>EEX EUA一级拍卖</strong><span>形成Auction Clearing Price；套利和做市使其难以长期脱离二级市场</span></div>
-        </div>
-        <div class="arrow">↓ 成交量加权</div>
-        <div class="flow-box highlight"><strong>CBAM Certificate 法定价格</strong><span>2026：按进口季度的EUA拍卖加权均价锁定 · 2027起：按周度EUA拍卖加权均价定价</span></div>
-      </div>
-
-      <div class="explain-grid">
-        <div>
-          <h3>1. CBAM证书没有独立的自由二级市场</h3>
-          <p>EUA是EU ETS的可交易排放配额，可以在一级拍卖和二级现货/衍生品市场交易；CBAM certificate主要是进口商的行政履约凭证，不能像EUA一样自由转手交易。因此不存在一个独立的“CBAM市场情绪”直接形成碳证价格。</p>
-        </div>
-        <div>
-          <h3>2. CBAM价格直接锚定EUA一级拍卖</h3>
-          <p>CBAM定价公式读取EU ETS拍卖清算价，并按拍卖成交量加权。也就是说，法律上的直接链条是“EUA一级拍卖价 → CBAM证书价”。2026年采用季度均价；从2027年起改为周度均价，因此采购时点开始真正影响2027当年义务的购证成本。</p>
-        </div>
-        <div>
-          <h3>3. EUA二级市场虽然不直接进入公式，但会间接影响CBAM</h3>
-          <p>期货和现货市场承担价格发现、套保和套利功能。若二级市场价格明显高于或低于一级拍卖，参与者会调整投标和交易，因此两者很难长期脱节。EUA期货曲线、现货价格、金融持仓最终会通过拍卖价格间接传导至CBAM。</p>
-        </div>
-        <div>
-          <h3>4. 大量购买CBAM证书不会机械推高下一场EUA拍卖</h3>
-          <p>购买1张CBAM证书并不意味着欧盟必须同步在市场买入或注销1张EUA，因此不存在“CBAM抢购 → 自动产生等量EUA买盘”的一对一机制。但如果进口商或金融机构为了未来CBAM负债使用EUA期货等工具套保，可能先影响二级市场，再间接传导至一级拍卖和未来CBAM价格。</p>
-        </div>
-        <div>
-          <h3>5. EEX周度CBAM参考价的用途</h3>
-          <p>EEX周度CBAM Reference Price与欧委会官方价格使用同源的EUA拍卖数据，因此非常适合跟踪“本周价格正在往哪里形成”；但它本质上是参考指标，最终法律结算仍以欧委会正式公布的CBAM certificate price为准。</p>
-        </div>
-        <div>
-          <h3>6. 对公司采购最重要的结论</h3>
-          <p>比较相邻购证窗口的价格后，由申报人结合已进口数量、法定持仓、现金流和已确认合同确定可择时张数。</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="grid two-col">
-      <article class="card" id="official-2026-prices">
-        <div class="section-head"><h2>2026固定价义务</h2><span class="badge fixed">价格不择时</span></div>
-        <table>
-          <thead><tr><th>进口季度</th><th>官方价格</th><th>状态</th></tr></thead>
-          <tbody id="officialPrices"></tbody>
-        </table>
-        <p class="fineprint">2027年实际付款购买2026义务证书时，仍按货物在2026年的进口季度价格结算。采购时点只影响现金流，不改变该季度单价。</p>
-      </article>
-
-      <article class="card">
-        <div class="section-head"><h2>2027及以后采购纪律</h2><span class="badge live">周度择时</span></div>
-        <div class="rules">
-          <div><strong>季度持仓</strong><p>按第22(2)条核算本年累计进口、适用的法定排放口径及免费配额调整，再核对季末至少50%的账户要求。首次跨过年度质量门槛时，按第22(2a)条在随后一个季度末履行。</p></div>
-          <div><strong>价差与历史价位</strong><p>门槛取 €2 与本期价 2% 中较高者。换价分为 30 + 30 × 价差/门槛，限在 0–60。历史价位分为 40 ×（1 − 最近26个完整拍卖周的百分位）。远期、政策和能源资料单独研判。</p></div>
-          <div><strong>年度交证</strong><p>2026年度首次申报交证截止2027年9月30日。对季度法定持仓和年度最终交证量分别建账。</p></div>
-          <div><a href="https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng">查看 CBAM 条例第20–24条</a></div>
-        </div>
-      </article>
-    </section>
-
-    <section class="grid two-col">
-      <article class="card">
-        <div class="section-head"><h2>EUA一级拍卖供给</h2><span class="muted">EEX公开数据</span></div>
-        <div id="supplyCards" class="mini-grid"></div>
-      </article>
-      <article class="card">
-        <div class="section-head"><h2>公开研究与规则更新</h2><span id="researchStatus" class="muted">—</span></div>
-        <h3 id="researchHeadline">等待研究更新</h3>
-        <div id="researchBody" class="research-body"></div>
-      </article>
-    </section>
-
-    <section class="card">
-      <div class="section-head"><h2>数据质量与官方来源</h2><span class="muted">可追溯 · 可审计</span></div>
-      <div id="errors" class="warnings"></div>
-      <div id="sources" class="sources"></div>
-    </section>
-  </main>
-
-  <footer>
-    <p>本看板用于企业CBAM采购、成本预测与风险管理，不构成金融投资建议。CBAM最终法律结算以欧盟委员会、CBAM Registry及主管机关正式规则为准。</p>
-  </footer>
-  <script src="app.js"></script>
-</body>
-</html>
+<section class="card entry"><h2>证据与数据口径</h2>
+<p>法定价格以欧委会公布为准。拍卖结果及其形成周、网页采集时间和业务判断日分别显示。价格和金额以欧元计。</p>
+<div class="nav" id="sources"></div></section>
+</main>
+<footer>本页供进口预算与履约复核使用。不保存或上传输入，不提交订单。实际申报请核对 CBAM 登记系统、欧委会及主管机关最新规则。<br>
+<a href="./MODEL_V3.md">V3 采购与提醒规则</a><a href="./data/current.json">公开数据</a><a href="./data/research.json">研究原文</a><a href="../">钢铁配额看板</a></footer>
+</body></html>
