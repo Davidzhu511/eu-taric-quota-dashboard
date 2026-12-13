@@ -1,22 +1,32 @@
 {
   "meta": {
-    "updated_at": "2026-12-13T06:58:08+00:00",
-    "status": "public_only_fallback",
-    "producer": "github_actions",
-    "confidence": "公开市场快照",
-    "research_completed": false,
+    "updated_at": "2026-12-13T09:19:45+00:00",
+    "status": "research_note",
+    "producer": "chatgpt_research",
+    "confidence": "欧委会、理事会、欧洲议会及 EEX 原表核实。四季度为截至最近成交日的估值，待正式公布。",
+    "research_completed": true,
     "public_data_date": "2026-12-11",
     "public_checked_at": "2026-12-13T06:58:02.709460+00:00"
   },
   "overlay_score": null,
-  "headline": "暂无新增公开研究",
-  "summary": "最近拍卖日期为 2026-12-11。价格比较见购证窗口。",
-  "bullets": [],
+  "headline": "钢材四季度购证预算参考 €85.61/张，欧委会定价待公布。欧盟 ETS 整体改革未达成一致",
+  "summary": "截至 2026 年 12 月 11 日，四季度 47 场 EEX ETS1 成功拍卖合计 113,869,000 份，按量加权约 €85.61/张。按最新日历仅余 12 月 14 日一场，计划 2,845,500 份。该估值仅供预算，欧委会计划 2027 年 1 月 4 日公布正式季度价。2026 年进口按进口季度定价，改变购买周不会改变单价。",
+  "bullets": [
+    "财务可在 12 月 14 日拍卖结果核实后更新预算。11 月 24 日已取消场次剔除。若剩余拍卖按计划足量成交，该场占季度总量约 2.44%，其成交价每相差 €1，季度均价约相差 €0.0244/张（舍入前）。",
+    "12 月 11 日德国拍卖 €81.04、1,544,500 份，令当周加权估值从前四场 €82.86 降至五场 €82.62。12 月 13 日开售前模拟为本期 €84.06、下期 €82.62，下期每千张低 €1,440，未达 €2/张门槛。此差额不适用于 2026 年季度固定价。",
+    "12 月 11 日环境理事会未能就 ETS 整体改革达成一致。钢材报价继续使用现行免费配额调整规则，暂不采用讨论中的延后退出路径。",
+    "另一项 ETS1 市场稳定储备修正案 2026/0085(COD) 于 12 月 11 日获理事会通过，欧洲议会记录为待签署。PE-CONS 67/26 规定在欧盟公报刊登后第 3 日生效，届时储备失效阈值从 4 亿提高到 7 亿份。该变化不会立即向拍卖市场新增 3 亿份配额。",
+    "购证平台授权法案 2026/3004(DEA) 于 12 月 11 日列出提前不反对建议，尚待欧洲议会表决。费用与付款细则待生效文本核实后再计入办理条件。"
+  ],
   "sources": [
-    "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
-    "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
-    "https://www.eex.com/en/markets/environmentals/environmental-indices",
     "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
-    "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng"
+    "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng",
+    "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+    "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_Auction_Calendar_24.11.2026.xlsx",
+    "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)",
+    "https://data.consilium.europa.eu/doc/document/PE-67-2026-INIT/en/pdf",
+    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3004(DEA)",
+    "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng"
   ]
 }
