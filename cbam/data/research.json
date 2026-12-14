@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-12-13T09:27:12+00:00",
+    "updated_at": "2026-12-14T06:50:59+00:00",
     "status": "research_note",
     "producer": "chatgpt_research",
-    "confidence": "欧委会、理事会、欧洲议会及 EEX 原表核实。四季度为截至最近成交日的估值，待正式公布。",
+    "confidence": "欧委会公告和 EEX 原表核实。四季度为截至最近成交日的预算估值。",
     "research_completed": true,
     "public_data_date": "2026-12-11",
     "public_checked_at": "2026-12-13T06:58:02.709460+00:00"
@@ -12,6 +12,7 @@
   "headline": "钢材四季度购证预算参考 €85.61/张，欧委会定价待公布。欧盟 ETS 整体改革未达成一致",
   "summary": "截至 2026 年 12 月 11 日，四季度 47 场 EEX ETS1 成功拍卖合计 113,869,000 份，按量加权约 €85.61/张。按最新日历仅余 12 月 14 日一场，计划 2,845,500 份。该估值仅供预算，欧委会计划 2027 年 1 月 4 日公布正式季度价。2026 年进口按进口季度定价，改变购买周不会改变单价。",
   "bullets": [
+    "欧委会 12 月 10 日确认，挪威和冰岛于 12 月 7 日与欧委会签署加入 CBAM 统一中央平台联合采购协议。两地自 2027 年 1 月 1 日起对相关进口实施 CBAM。符合资格的当地进口商可通过同一平台购证及申请回购，平台计划于 2027 年 2 月 1 日启用。两地进口商可按这两个日期分别准备进口申报和购证资金。",
     "财务可在 12 月 14 日拍卖结果核实后更新预算。11 月 24 日已取消场次剔除。若剩余拍卖按计划足量成交，该场占季度总量约 2.44%，其成交价每相差 €1，季度均价约相差 €0.0244/张（舍入前）。",
     "12 月 11 日德国拍卖 €81.04、1,544,500 份，令当周加权估值从前四场 €82.86 降至五场 €82.62。12 月 13 日开售前模拟为本期 €84.06、下期 €82.62，下期每千张低 €1,440，未达 €2/张门槛。此差额不适用于 2026 年季度固定价。",
     "12 月 11 日环境理事会未能就 ETS 整体改革达成一致。钢材报价继续使用现行免费配额调整规则，暂不采用讨论中的延后退出路径。",
@@ -30,6 +31,7 @@
     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3004(DEA)",
     "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng",
     "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/e45c866809e87a47c7c55de18a91f0f8119ae900/cbam/data/current.json",
-    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/e45c866809e87a47c7c55de18a91f0f8119ae900/scripts/cbam_windows.py"
+    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/e45c866809e87a47c7c55de18a91f0f8119ae900/scripts/cbam_windows.py",
+    "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en"
   ]
 }
