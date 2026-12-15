@@ -1,5 +1,27 @@
 [
   {
+    "headline": "2026 年第四季度 CBAM 预算参考 €85.49/张，欧盟理事会对购证平台授权法案未提出异议",
+    "summary": "EEX 年度日历的最后一场拍卖于 2026 年 12 月 14 日以 €80.86 成交 2,845,500 份。计入该场后，四季度 48 场成功拍卖合计 116,714,500 份，成交量加权均价为 €85.49/张，较前次预算估值 €85.61/张低 €0.12/张。欧委会计划 2027 年 1 月 4 日公布正式季度价。欧洲议会立法观察站记录理事会 12 月 14 日未对购证平台授权法案提出异议，仍待欧洲议会表决。",
+    "sources": [
+      "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+      "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_Auction_Calendar_24.11.2026.xlsx",
+      "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng",
+      "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3004(DEA)",
+      "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en"
+    ],
+    "updated_at": "2026-12-15T06:43:43+00:00",
+    "public_data_date": "2026-12-14",
+    "bullets": [
+      "财务可在本轮报价及预算复核中采用 €85.49/张的第四季度参考价，2027 年 1 月 4 日以欧委会价格表更新。按两次公布的预算估值比较，每千张参考成本下降 €120。2026 年进口按进口季度固定定价。",
+      "EEX 四季度估算采用 Σ清算价×成交量 ÷ Σ成交量，剔除 11 月 24 日已取消场次。12 月 14 日是已公布 2026 日历上的末场，成交足量，季度加权均价由 €85.6085 降至 €85.4927（舍入前）。",
+      "12 月 15 日晨间预计算的原始证据日期为 12 月 14 日，窗口本期为 12 月 7 日起完整拍卖周的 €82.62/张，近半年第 46.15 百分位。EEX 原表补证了 12 月 14 日的单场成交，本周截至本轮仍只有一场，低于 V3 周内估值的三场要求。下一期估值、价差及评分缺项。2027 年 2 月 1 日起销售证书，当前仅为模拟。",
+      "2026/3004(DEA) 属于购证平台付款、收费、购证及回购的授权法案。欧洲议会立法观察站列明，理事会于 2026 年 12 月 14 日未提出异议，欧洲议会表决仍待完成。报预算及安排付款时，平台费和具体到账规则仍以最终生效文本为准。",
+      "欧委会 12 月 10 日确认，挪威和冰岛于 12 月 7 日与欧委会签署加入 CBAM 统一中央平台联合采购协议。两地自 2027 年 1 月 1 日起对相关进口实施 CBAM。符合资格的当地进口商可通过同一平台购证及申请回购，平台计划于 2027 年 2 月 1 日启用。两地进口商可按这两个日期分别准备进口申报和购证资金。"
+    ]
+  },
+  {
     "headline": "钢材四季度购证预算参考 €85.61/张，欧委会定价待公布。欧盟 ETS 整体改革未达成一致",
     "summary": "截至 2026 年 12 月 11 日，四季度 47 场 EEX ETS1 成功拍卖合计 113,869,000 份，按量加权约 €85.61/张。按最新日历仅余 12 月 14 日一场，计划 2,845,500 份。该估值仅供预算，欧委会计划 2027 年 1 月 4 日公布正式季度价。2026 年进口按进口季度定价，改变购买周不会改变单价。",
     "sources": [
