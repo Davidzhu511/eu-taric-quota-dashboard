@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updated_at": "2026-12-15T06:43:43+00:00",
+    "updated_at": "2026-12-16T06:45:04+00:00",
     "status": "research_note",
     "producer": "chatgpt_research",
-    "confidence": "直接核实 EEX 成交原表、欧委会价格表和欧洲议会立法观察站。四季度价格为按官方方法计算的预算估值。",
+    "confidence": "核实 EEX 成交原表及日历、欧委会价格表和欧洲议会立法观察站，并与主分支 V3 模拟窗口比对。四季度价格为预算估值。",
     "research_completed": true,
     "public_data_date": "2026-12-14",
-    "public_checked_at": "2026-12-15T06:43:43+00:00"
+    "public_checked_at": "2026-12-16T06:45:04+00:00"
   },
   "overlay_score": null,
   "headline": "2026 年第四季度 CBAM 预算参考 €85.49/张，欧盟理事会对购证平台授权法案未提出异议",
@@ -14,7 +14,7 @@
   "bullets": [
     "财务可在本轮报价及预算复核中采用 €85.49/张的第四季度参考价，2027 年 1 月 4 日以欧委会价格表更新。按两次公布的预算估值比较，每千张参考成本下降 €120。2026 年进口按进口季度固定定价。",
     "EEX 四季度估算采用 Σ清算价×成交量 ÷ Σ成交量，剔除 11 月 24 日已取消场次。12 月 14 日是已公布 2026 日历上的末场，成交足量，季度加权均价由 €85.6085 降至 €85.4927（舍入前）。",
-    "12 月 15 日晨间预计算的原始证据日期为 12 月 14 日，窗口本期为 12 月 7 日起完整拍卖周的 €82.62/张，近半年第 46.15 百分位。EEX 原表补证了 12 月 14 日的单场成交，本周截至本轮仍只有一场，低于 V3 周内估值的三场要求。下一期估值、价差及评分缺项。2027 年 2 月 1 日起销售证书，当前仅为模拟。",
+    "12 月 16 日晨间窗口为开售前模拟，原始计算证据日期为 12 月 15 日，最近实际成交日为 12 月 14 日。EEX 日历在 12 月 14 日起的形成周只安排一场，原表确认全部 2,845,500 份按日历成交。该周满足 V3 完整拍卖周的判定，三场门槛适用于未完成周的周内估值。12 月 15 日晨间预计算时末场成交尚未进入仓库快照，所以下期当时缺项。更新后，本期估值 €82.62/张，下期估值 €80.86/张，下一期每千张低 €1,760，未达 €2/张的门槛，评分 25.1，历史价位第 46.15 百分位。2027 年 2 月 1 日起销售证书。",
     "2026/3004(DEA) 属于购证平台付款、收费、购证及回购的授权法案。欧洲议会立法观察站列明，理事会于 2026 年 12 月 14 日未提出异议，欧洲议会表决仍待完成。报预算及安排付款时，平台费和具体到账规则仍以最终生效文本为准。",
     "欧委会 12 月 10 日确认，挪威和冰岛于 12 月 7 日与欧委会签署加入 CBAM 统一中央平台联合采购协议。两地自 2027 年 1 月 1 日起对相关进口实施 CBAM。符合资格的当地进口商可通过同一平台购证及申请回购，平台计划于 2027 年 2 月 1 日启用。两地进口商可按这两个日期分别准备进口申报和购证资金。"
   ],
@@ -25,6 +25,8 @@
     "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng",
     "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng",
     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3004(DEA)",
-    "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en"
+    "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/current.json",
+    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/scripts/cbam_windows.py"
   ]
 }
