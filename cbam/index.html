@@ -7,7 +7,7 @@
 
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
-</head>
+<script src="uk.js" defer></script></head>
 <body>
 <header>
 <div class="nav"><span class="brand">CBAM</span><h1>钢材碳成本与购证判断</h1></div>
@@ -15,7 +15,7 @@
 </header>
 <main>
 <nav class="jump" aria-label="看板章节">
-<a href="#budget">吨钢成本</a><a href="#decision">购证理由</a><a href="#decision-path">50% 持证与缺口</a><a href="#quote">报价测算</a><a href="#review">历史复盘</a><a href="#policy">法规与研究</a>
+<a href="#budget">欧盟吨钢成本</a><a href="#uk">英国季度税率 · 英欧比价</a><a href="#decision">购证理由</a><a href="#decision-path">50% 持证与缺口</a><a href="#quote">报价测算</a><a href="#review">历史复盘</a><a href="#policy">法规与研究</a>
 </nav>
 <section class="hero">
 <div aria-live="polite">
@@ -123,6 +123,30 @@
 </form>
 <div class="explain" aria-live="polite"><b id="ledgerTitle">缺口待核实</b><div id="ledgerText"></div><div id="flexImpact"></div></div>
 </details>
+</section>
+<section class="card entry" id="uk">
+<div class="top"><h2>英国钢铁 CBAM · 按进口季度</h2><a href="https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam">HMRC 正式税率 ↗</a></div>
+<p id="ukStatus">正在核对英国数据…</p>
+<div class="bucket-grid" id="ukRates"></div>
+<p id="ukDates"></p>
+<details><summary>历史税率、环比与修订（£/tCO₂e）</summary><div id="ukHistory"></div></details>
+<h3>吨钢成本与跨季比较 · 本机模拟</h3>
+<p>示例为 1,000 吨钢、每吨排放 2 tCO₂e、无减免。请独立核实商品范围和原产地，标签不自动匹配税则。减免填已按英国规则折算的每吨钢金额。两季假定排放和减免相同。</p>
+<div class="fields"><label>英国进口日期<input id="uk0" type="date" autocomplete="off"></label>
+<label>钢材品种 / 商品编码<input id="uk1" type="text" autocomplete="off"></label>
+<label>原产国<input id="uk2" type="text" autocomplete="off"></label>
+<label>重量（吨）<input id="uk3" type="number" step="any" min="0" value="1000" autocomplete="off"></label>
+<label>英国隐含排放（tCO₂e/吨钢）<input id="uk4" type="number" step="any" min="0" value="2" autocomplete="off"></label>
+<label>英国合规减免（£/吨钢）<input id="uk5" type="number" step="any" min="0" value="0" autocomplete="off"></label>
+<label>下一季假设税率（£/tCO₂e）<input id="uk6" type="number" step="any" min="0" value="" autocomplete="off"></label>
+<label>调整进口增加的费用（£/吨钢）<input id="uk7" type="number" step="any" min="0" value="" autocomplete="off"></label>
+<label>欧盟净需证量（张/吨钢）<input id="uk8" type="number" step="any" min="0" value="" autocomplete="off"></label>
+<label>欧盟情景证价（€/张）<input id="uk9" type="number" step="any" min="0" value="" autocomplete="off"></label>
+<label>汇率（1 GBP 折合 EUR）<input id="uk10" type="number" step="any" min="0" value="" autocomplete="off"></label>
+</div>
+<div aria-live="polite"><h3 id="ukCost"></h3><p id="ukMove"></p><p id="ukEU"></p></div>
+<p>英国每吨成本 = max(0，隐含排放 × 季度税率 − 合规减免)。欧盟每吨成本 = 净需证量 × 证价。只比较碳成本，汇率仅供报价。输入不上传。</p>
+<details><summary>英国法规研究</summary><p id="ukNote"></p></details>
 </section>
 <section class="card entry" id="quote">
 <div class="top"><h2>钢材报价与资金情景</h2><span class="tag gold">本机假设 · 不计入台账</span></div>

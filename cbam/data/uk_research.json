@@ -1,0 +1,8 @@
+{
+  "meta":{"status":"research_note","updated_at":"2026-12-17T17:15:00+01:00","confidence":"high","public_data_date":"2026-12-17"},
+  "headline":"英国钢铁按进口季度适用行业税率",
+  "summary":"2027 年第一季度钢铁正式税率为 £10.33/tCO₂e。季度公布时间取决于上一季度最后一场 UK ETS 拍卖。",
+  "bullets":["按商品编码核实范围，按英国进口季度匹配税率。","页面更新日与各季度税率首次公布日分别记录。"],
+  "sources":[{"name":"HMRC","url":"https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam"}],
+  "overlay_score":null
+}
