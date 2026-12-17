@@ -1,8 +1,17 @@
 {
+  "attempted": "2026-12-17",
+  "rates": {
+    "2027Q1": 10.33
+  },
+  "revisions": [
+    {
+      "observed": "2026-12-17",
+      "quarter": "2027Q1",
+      "rate": 10.33
+    }
+  ],
   "source": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
-  "unit": "GBP/tCO2e",
-  "verified": "2026-12-17",
   "status": "ok",
-  "rates": {"2027Q1": 10.33},
-  "revisions": [{"quarter":"2027Q1","observed":"2026-12-17","rate":10.33}]
+  "unit": "GBP/tCO2e",
+  "verified": "2026-12-17"
 }
