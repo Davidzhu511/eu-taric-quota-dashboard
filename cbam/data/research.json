@@ -1,34 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-17T06:49:01+00:00",
-    "status": "research_note",
-    "producer": "chatgpt_research",
-    "confidence": "核实欧洲议会立法观察站、欧委会授权文本、欧委会价格表及 EEX 原表。平台授权法案完成审查，公报刊登尚待核实。",
-    "research_completed": true,
+    "updated_at": "2026-12-19T20:23:50+00:00",
+    "status": "public_only_fallback",
+    "producer": "github_actions",
+    "confidence": "公开市场快照",
+    "research_completed": false,
     "public_data_date": "2026-12-14",
-    "public_checked_at": "2026-12-17T06:49:01+00:00"
+    "public_checked_at": "2026-12-19T20:23:46.360762+00:00"
   },
   "overlay_score": null,
-  "headline": "CBAM 购证平台授权法案完成两机构审查，文本列明每千张 €50 平台费及到账条件",
-  "summary": "欧盟理事会于 2026 年 12 月 14 日未提出异议，欧洲议会于 12 月 15 日作出决定后，立法观察站将购证平台授权法案 2026/3004(DEA) 标为审查完成。欧委会文本 C(2026) 8367 第 15 条列明每张 €0.05 的平台费，第 1、13 条按平台足额收到结清款项的日历日期认定购买日。第 27 条规定欧盟公报刊登当日生效，购证及收费条款自 2027 年 2 月 1 日起适用。本轮尚未核实公报刊登。2026 年第四季度预算参考仍为 €85.49/张。",
-  "bullets": [
-    "财务与授权申报人可在 2027 年 2 月 1 日开售前，用 €50/千张做购证平台费预算，并在公报及平台细则核实后确认付款安排。该费用为文本第 15 条所列统一平台售证费。四季度 €85.49/张为证书价格预算估值，欧委会计划 2027 年 1 月 4 日公布正式价。2026 年进口按进口季度固定定价。",
-    "文本第 1、13 条规定，以平台足额收到已结清款项的日历日期认定购买日。若旧价申请在换价日或之后到账，申请取消，平台退还已收款项及适用费用。办理前应核对付款到账时间和登记账户的可计入余额。第 27 条规定自公报刊登当日生效，从 2027 年 2 月 1 日起适用，平台设立与管理的第 6 条从生效日起适用。本轮尚未核实公报刊登。",
-    "ETS1 市场稳定储备修正案 2026/0085(COD) 于 12 月 16 日签署，立法观察站显示待公报刊登。通过文本将储备配额失效阈值从 4 亿份调至 7 亿份，从刊登日后第三日生效。该阈值调整本身不等于立即增加可上拍配额。",
-    "12 月 17 日主分支的开售前模拟本期估值为 €82.62/张，下期估值 €80.86/张，下一期每千张低 €1,760，未达 €2/张门槛，评分 25.1，历史价位第 46.15 百分位。最新成交日期为 12 月 14 日，日历该周安排的唯一一场成交足量，满足 V3 完整拍卖周判定。",
-    "EEX 四季度估值按 48 场成功拍卖的成交量加权，总成交 116,714,500 份，平均 €85.492743/张。12 月 14 日末场以 €80.86 成交 2,845,500 份，11 月 24 日已取消场次剔除。",
-    "欧委会 12 月 10 日确认，挪威和冰岛于 12 月 7 日与欧委会签署加入 CBAM 统一中央平台联合采购协议。两地自 2027 年 1 月 1 日起对相关进口实施 CBAM。符合资格的当地进口商可通过同一平台购证及申请回购，平台计划于 2027 年 2 月 1 日启用。两地进口商可按这两个日期分别准备进口申报和购证资金。"
-  ],
+  "headline": "暂无新增公开研究",
+  "summary": "最近拍卖日期为 2026-12-14。价格比较见购证窗口。",
+  "bullets": [],
   "sources": [
-    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3004(DEA)",
-    "https://data.consilium.europa.eu/doc/document/ST-16474-2026-INIT/en/pdf",
-    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
-    "https://eur-lex.europa.eu/eli/reg/2023/956/2025-10-20/eng",
     "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
-    "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_Auction_Calendar_24.11.2026.xlsx",
-    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0085(COD)",
-    "https://data.consilium.europa.eu/doc/document/PE-67-2026-INIT/en/pdf",
-    "https://github.com/Davidzhu511/eu-taric-quota-dashboard/blob/main/cbam/data/current.json",
-    "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en"
+    "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
+    "https://www.eex.com/en/markets/environmentals/environmental-indices",
+    "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    "https://eur-lex.europa.eu/eli/reg_impl/2025/2548/oj/eng"
   ]
 }
