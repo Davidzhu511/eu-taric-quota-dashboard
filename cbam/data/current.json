@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-20T20:37:39.233314+00:00",
+    "checked_at": "2026-12-21T23:42:38.243125+00:00",
     "data_date": "2026-12-14",
     "status": "ok",
     "errors": [],
-    "auctions_due_through": "2026-12-20",
+    "auctions_due_through": "2026-12-21",
     "methodology_version": "3.0.0"
   },
   "sources": {
@@ -5405,18 +5405,10 @@
     ]
   },
   "procurement_window": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-22",
     "next_effective_from": null,
     "mode": "simulation",
     "current": {
-      "price": 82.62,
-      "formation_week": "2026-12-07",
-      "kind": "complete_estimate",
-      "auctions": 5,
-      "volume": 11863000,
-      "planned_volume": 11863000
-    },
-    "next": {
       "price": 80.86,
       "formation_week": "2026-12-14",
       "kind": "complete_estimate",
@@ -5424,35 +5416,33 @@
       "volume": 2845500,
       "planned_volume": 2845500
     },
-    "score": 25.1,
+    "next": {
+      "price": 80.86,
+      "kind": "no_auctions_estimate",
+      "formation_week": "2026-12-21",
+      "reference_week": "2026-12-14"
+    },
+    "score": 60.8,
     "max_score": 100,
-    "spread": -1.76,
-    "impact_per_1000": -1760,
+    "spread": 0.0,
+    "impact_per_1000": 0,
     "threshold": 2.0,
-    "spread_points": 3.6,
-    "history_points": 21.5,
-    "percentile": 0.4615,
+    "spread_points": 30.0,
+    "history_points": 30.8,
+    "percentile": 0.2308,
     "history_weeks": 26,
     "direction": "within_threshold",
-    "history_lower": 12,
+    "history_lower": 6,
     "history_equal": 0,
     "official_source_verified": true,
     "market_source_verified": true,
     "actionable": false
   },
   "morning_window": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-23",
     "next_effective_from": null,
     "mode": "simulation",
     "current": {
-      "price": 82.62,
-      "formation_week": "2026-12-07",
-      "kind": "complete_estimate",
-      "auctions": 5,
-      "volume": 11863000,
-      "planned_volume": 11863000
-    },
-    "next": {
       "price": 80.86,
       "formation_week": "2026-12-14",
       "kind": "complete_estimate",
@@ -5460,23 +5450,29 @@
       "volume": 2845500,
       "planned_volume": 2845500
     },
-    "score": 25.1,
+    "next": {
+      "price": 80.86,
+      "kind": "no_auctions_estimate",
+      "formation_week": "2026-12-21",
+      "reference_week": "2026-12-14"
+    },
+    "score": 60.8,
     "max_score": 100,
-    "spread": -1.76,
-    "impact_per_1000": -1760,
+    "spread": 0.0,
+    "impact_per_1000": 0,
     "threshold": 2.0,
-    "spread_points": 3.6,
-    "history_points": 21.5,
-    "percentile": 0.4615,
+    "spread_points": 30.0,
+    "history_points": 30.8,
+    "percentile": 0.2308,
     "history_weeks": 26,
     "direction": "within_threshold",
-    "history_lower": 12,
+    "history_lower": 6,
     "history_equal": 0,
-    "evidence_as_of": "2026-12-20",
+    "evidence_as_of": "2026-12-22",
     "actionable": false
   },
   "public_score": {
-    "score": 25.1,
+    "score": 60.8,
     "max_score": 100,
     "model": "60/40",
     "mode": "simulation"
