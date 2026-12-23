@@ -3,8 +3,8 @@
   "retention_days": 45,
   "sources": {
     "EU": {
-      "checked_at": "2026-12-22T16:17:05+01:00",
-      "official_update_date": "2026-12-21",
+      "checked_at": "2026-12-23T15:26:06+01:00",
+      "official_update_date": "2026-12-22",
       "dataset_version": null,
       "validity_period": "01-10-2026 - 31-12-2026",
       "next_period": "01-01-2027 - 31-03-2027",
@@ -15,12 +15,12 @@
       "pending_unknown_count": 0
     },
     "UK": {
-      "checked_at": "2026-12-22T15:41:26+01:00",
-      "official_update_date": "2026-12-20",
-      "dataset_version": "1.0.1041",
+      "checked_at": "2026-12-23T15:27:04+01:00",
+      "official_update_date": "2026-12-23",
+      "dataset_version": "1.0.1042",
       "validity_period": "2026-10-01 — 2026-12-31",
       "next_period": "2027-01-01 — 2027-03-31",
-      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1041/reports/quotas-including-current-volumes/data?format=csv&download",
+      "source_url": "https://data.api.trade.gov.uk/v1/datasets/uk-trade-quotas/versions/v1.0.1042/reports/quotas-including-current-volumes/data?format=csv&download",
       "successful_count": 5,
       "failed_count": 0,
       "total_count": 5,
@@ -51,6 +51,53 @@
     }
   },
   "events": [
+    {
+      "id": "7325704cefbf31257ebd9809",
+      "observed_on": "2026-12-23",
+      "jurisdiction": "EU",
+      "kind": "material_balance_drop",
+      "code": "099820",
+      "before": {
+        "category": "2",
+        "origin": "Türkiye",
+        "period": "01-10-2026 - 31-12-2026",
+        "china_applicable": false,
+        "balance_kg": 7054230,
+        "initial_kg": 60152910,
+        "amount_kg": 62177631,
+        "pending_kg": 3605125,
+        "pressure": 0.511059,
+        "status": null,
+        "blocking": "",
+        "suspension": "",
+        "future_period": "01-01-2027 - 31-03-2027",
+        "future_initial_kg": 60152910,
+        "checked_at": "2026-12-22T16:17:05+01:00",
+        "official_update_date": "2026-12-21",
+        "source_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099820",
+        "status_source_url": null
+      },
+      "after": {
+        "category": "2",
+        "origin": "Türkiye",
+        "period": "01-10-2026 - 31-12-2026",
+        "china_applicable": false,
+        "balance_kg": 3966685,
+        "initial_kg": 60152910,
+        "amount_kg": 62177631,
+        "pending_kg": 580807,
+        "pressure": 0.146421,
+        "status": null,
+        "blocking": "",
+        "suspension": "",
+        "future_period": "01-01-2027 - 31-03-2027",
+        "future_initial_kg": 60152910,
+        "checked_at": "2026-12-23T15:26:06+01:00",
+        "official_update_date": "2026-12-22",
+        "source_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099820",
+        "status_source_url": null
+      }
+    },
     {
       "id": "e292d35773d09cc091320325",
       "observed_on": "2026-12-19",
