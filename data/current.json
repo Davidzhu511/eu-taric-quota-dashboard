@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checked_at": "2026-12-24T15:27:05+01:00",
-    "official_update_date": "2026-12-23",
+    "checked_at": "2026-12-25T15:20:56+01:00",
+    "official_update_date": "2026-12-24",
     "validity_period": "01-10-2026 - 31-12-2026",
     "next_period": "01-01-2027 - 31-03-2027",
     "blocking_period": "29-10-2026 - 13-11-2026",
@@ -37,7 +37,7 @@
       "last_allocation_date": "10-12-2026",
       "blocking_period": "05-12-2026 - 31-12-2026 29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099801",
       "not_yet_effective": false,
       "next_period": {
@@ -73,7 +73,7 @@
       "last_allocation_date": "14-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099802",
       "not_yet_effective": false,
       "next_period": {
@@ -109,7 +109,7 @@
       "last_allocation_date": "01-12-2026",
       "blocking_period": "29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099803",
       "not_yet_effective": false,
       "next_period": {
@@ -145,7 +145,7 @@
       "last_allocation_date": "18-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099804",
       "not_yet_effective": false,
       "next_period": {
@@ -181,7 +181,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099805",
       "not_yet_effective": false,
       "next_period": {
@@ -203,11 +203,11 @@
       "initial_amount_kg": 115457520,
       "amount_kg": 125696801,
       "balance_kg": 16144822,
-      "awaiting_allocation_kg": 0,
-      "awaiting_ratio": 0.0,
-      "awaiting_to_balance_ratio": 0.0,
+      "awaiting_allocation_kg": 1616981,
+      "awaiting_ratio": 0.014005,
+      "awaiting_to_balance_ratio": 0.100155,
       "remaining_percentage": 13.9833,
-      "effective_buffer_kg": 16144822,
+      "effective_buffer_kg": 14527841,
       "outside_ratio": 0.0,
       "estimated_blended_tariff_pct": 0.0,
       "allocated_percentage": 100.0,
@@ -217,7 +217,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099806",
       "not_yet_effective": false,
       "next_period": {
@@ -253,7 +253,7 @@
       "last_allocation_date": "02-12-2026",
       "blocking_period": "16-12-2026 - 08-01-2027",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099807",
       "not_yet_effective": false,
       "next_period": {
@@ -289,7 +289,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099808",
       "not_yet_effective": false,
       "next_period": {
@@ -325,7 +325,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099809",
       "not_yet_effective": false,
       "next_period": {
@@ -361,7 +361,7 @@
       "last_allocation_date": "10-12-2026",
       "blocking_period": "05-12-2026 - 31-12-2026 29-10-2026 - 13-11-2026 06-10-2026 - 12-10-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099500",
       "not_yet_effective": false,
       "next_period": {
@@ -397,7 +397,7 @@
       "last_allocation_date": "22-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099701",
       "not_yet_effective": false,
       "next_period": {
@@ -433,7 +433,7 @@
       "last_allocation_date": "21-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099705",
       "not_yet_effective": false,
       "next_period": {
@@ -469,7 +469,7 @@
       "last_allocation_date": "23-11-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099702",
       "not_yet_effective": false,
       "next_period": {
@@ -505,7 +505,7 @@
       "last_allocation_date": "16-11-2026",
       "blocking_period": "29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099810",
       "not_yet_effective": false,
       "next_period": {
@@ -541,7 +541,7 @@
       "last_allocation_date": "",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099811",
       "not_yet_effective": false,
       "next_period": {
@@ -577,7 +577,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099704",
       "not_yet_effective": false,
       "next_period": {
@@ -613,7 +613,7 @@
       "last_allocation_date": "11-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099812",
       "not_yet_effective": false,
       "next_period": {
@@ -635,11 +635,11 @@
       "initial_amount_kg": 3531910,
       "amount_kg": 3531910,
       "balance_kg": 127106,
-      "awaiting_allocation_kg": 26223,
-      "awaiting_ratio": 0.007425,
-      "awaiting_to_balance_ratio": 0.206308,
+      "awaiting_allocation_kg": 92129,
+      "awaiting_ratio": 0.026085,
+      "awaiting_to_balance_ratio": 0.72482,
       "remaining_percentage": 3.5988,
-      "effective_buffer_kg": 100883,
+      "effective_buffer_kg": 34977,
       "outside_ratio": 0.0,
       "estimated_blended_tariff_pct": 0.0,
       "allocated_percentage": 100.0,
@@ -649,7 +649,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099703",
       "not_yet_effective": false,
       "next_period": {
@@ -685,7 +685,7 @@
       "last_allocation_date": "10-12-2026",
       "blocking_period": "05-12-2026 - 31-12-2026 29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099600",
       "not_yet_effective": false,
       "next_period": {
@@ -721,7 +721,7 @@
       "last_allocation_date": "12-10-2026",
       "blocking_period": "29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099700",
       "not_yet_effective": false,
       "next_period": {
@@ -757,7 +757,7 @@
       "last_allocation_date": "22-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099817",
       "not_yet_effective": false,
       "next_period": {
@@ -793,7 +793,7 @@
       "last_allocation_date": "18-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099818",
       "not_yet_effective": false,
       "next_period": {
@@ -829,7 +829,7 @@
       "last_allocation_date": "17-12-2026",
       "blocking_period": "24-12-2026 - 15-01-2027",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099819",
       "not_yet_effective": false,
       "next_period": {
@@ -851,11 +851,11 @@
       "initial_amount_kg": 60152910,
       "amount_kg": 62177631,
       "balance_kg": 2609418,
-      "awaiting_allocation_kg": 23937,
-      "awaiting_ratio": 0.000398,
-      "awaiting_to_balance_ratio": 0.009173,
+      "awaiting_allocation_kg": 35727,
+      "awaiting_ratio": 0.000594,
+      "awaiting_to_balance_ratio": 0.013692,
       "remaining_percentage": 4.338,
-      "effective_buffer_kg": 2585481,
+      "effective_buffer_kg": 2573691,
       "outside_ratio": 0.0,
       "estimated_blended_tariff_pct": 0.0,
       "allocated_percentage": 100.0,
@@ -865,7 +865,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099820",
       "not_yet_effective": false,
       "next_period": {
@@ -901,7 +901,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099821",
       "not_yet_effective": false,
       "next_period": {
@@ -923,11 +923,11 @@
       "initial_amount_kg": 29457810,
       "amount_kg": 57863638,
       "balance_kg": 57557575,
-      "awaiting_allocation_kg": 0,
+      "awaiting_allocation_kg": 4,
       "awaiting_ratio": 0.0,
       "awaiting_to_balance_ratio": 0.0,
       "remaining_percentage": 195.3899,
-      "effective_buffer_kg": 57557575,
+      "effective_buffer_kg": 57557571,
       "outside_ratio": 0.0,
       "estimated_blended_tariff_pct": 0.0,
       "allocated_percentage": 100.0,
@@ -937,7 +937,7 @@
       "last_allocation_date": "22-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099822",
       "not_yet_effective": false,
       "next_period": {
@@ -973,7 +973,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099823",
       "not_yet_effective": false,
       "next_period": {
@@ -995,11 +995,11 @@
       "initial_amount_kg": 33670610,
       "amount_kg": 65686356,
       "balance_kg": 51883256,
-      "awaiting_allocation_kg": 42297,
-      "awaiting_ratio": 0.001256,
-      "awaiting_to_balance_ratio": 0.000815,
+      "awaiting_allocation_kg": 1738777,
+      "awaiting_ratio": 0.051641,
+      "awaiting_to_balance_ratio": 0.033513,
       "remaining_percentage": 154.0906,
-      "effective_buffer_kg": 51840959,
+      "effective_buffer_kg": 50144479,
       "outside_ratio": 0.0,
       "estimated_blended_tariff_pct": 0.0,
       "allocated_percentage": 100.0,
@@ -1009,7 +1009,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "18-12-2026 - 22-12-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099502",
       "not_yet_effective": false,
       "next_period": {
@@ -1045,7 +1045,7 @@
       "last_allocation_date": "10-12-2026",
       "blocking_period": "05-12-2026 - 31-12-2026 29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099602",
       "not_yet_effective": false,
       "next_period": {
@@ -1081,7 +1081,7 @@
       "last_allocation_date": "21-12-2026",
       "blocking_period": "29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099707",
       "not_yet_effective": false,
       "next_period": {
@@ -1117,7 +1117,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099709",
       "not_yet_effective": false,
       "next_period": {
@@ -1153,7 +1153,7 @@
       "last_allocation_date": "07-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099710",
       "not_yet_effective": false,
       "next_period": {
@@ -1189,7 +1189,7 @@
       "last_allocation_date": "21-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099708",
       "not_yet_effective": false,
       "next_period": {
@@ -1225,7 +1225,7 @@
       "last_allocation_date": "02-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099832",
       "not_yet_effective": false,
       "next_period": {
@@ -1261,7 +1261,7 @@
       "last_allocation_date": "16-12-2026",
       "blocking_period": "29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099833",
       "not_yet_effective": false,
       "next_period": {
@@ -1297,7 +1297,7 @@
       "last_allocation_date": "07-10-2026",
       "blocking_period": "05-12-2026 - 31-12-2026 29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099834",
       "not_yet_effective": false,
       "next_period": {
@@ -1333,7 +1333,7 @@
       "last_allocation_date": "07-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099835",
       "not_yet_effective": false,
       "next_period": {
@@ -1369,7 +1369,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099836",
       "not_yet_effective": false,
       "next_period": {
@@ -1405,7 +1405,7 @@
       "last_allocation_date": "22-12-2026",
       "blocking_period": "06-10-2026 - 12-10-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099505",
       "not_yet_effective": false,
       "next_period": {
@@ -1441,7 +1441,7 @@
       "last_allocation_date": "04-12-2026",
       "blocking_period": "05-12-2026 - 31-12-2026 29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099605",
       "not_yet_effective": false,
       "next_period": {
@@ -1477,7 +1477,7 @@
       "last_allocation_date": "15-10-2026",
       "blocking_period": "05-12-2026 - 31-12-2026 29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099714",
       "not_yet_effective": false,
       "next_period": {
@@ -1513,7 +1513,7 @@
       "last_allocation_date": "22-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099718",
       "not_yet_effective": false,
       "next_period": {
@@ -1549,7 +1549,7 @@
       "last_allocation_date": "09-12-2026",
       "blocking_period": "11-12-2026 - 31-12-2026 29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099716",
       "not_yet_effective": false,
       "next_period": {
@@ -1585,7 +1585,7 @@
       "last_allocation_date": "28-10-2026",
       "blocking_period": "29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099715",
       "not_yet_effective": false,
       "next_period": {
@@ -1621,7 +1621,7 @@
       "last_allocation_date": "03-11-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099717",
       "not_yet_effective": false,
       "next_period": {
@@ -1657,7 +1657,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099837",
       "not_yet_effective": false,
       "next_period": {
@@ -1693,7 +1693,7 @@
       "last_allocation_date": "04-12-2026",
       "blocking_period": "05-12-2026 - 31-12-2026 29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099838",
       "not_yet_effective": false,
       "next_period": {
@@ -1729,7 +1729,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099839",
       "not_yet_effective": false,
       "next_period": {
@@ -1765,7 +1765,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099840",
       "not_yet_effective": false,
       "next_period": {
@@ -1801,7 +1801,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099841",
       "not_yet_effective": false,
       "next_period": {
@@ -1823,11 +1823,11 @@
       "initial_amount_kg": 19514400,
       "amount_kg": 19514400,
       "balance_kg": 5026596,
-      "awaiting_allocation_kg": 0,
-      "awaiting_ratio": 0.0,
-      "awaiting_to_balance_ratio": 0.0,
+      "awaiting_allocation_kg": 3000,
+      "awaiting_ratio": 0.000154,
+      "awaiting_to_balance_ratio": 0.000597,
       "remaining_percentage": 25.7584,
-      "effective_buffer_kg": 5026596,
+      "effective_buffer_kg": 5023596,
       "outside_ratio": 0.0,
       "estimated_blended_tariff_pct": 0.0,
       "allocated_percentage": 100.0,
@@ -1837,7 +1837,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "06-10-2026 - 12-10-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099506",
       "not_yet_effective": false,
       "next_period": {
@@ -1873,7 +1873,7 @@
       "last_allocation_date": "18-12-2026",
       "blocking_period": "29-10-2026 - 13-11-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099606",
       "not_yet_effective": false,
       "next_period": {
@@ -1909,7 +1909,7 @@
       "last_allocation_date": "18-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099719",
       "not_yet_effective": false,
       "next_period": {
@@ -1945,7 +1945,7 @@
       "last_allocation_date": "23-12-2026",
       "blocking_period": "",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099720",
       "not_yet_effective": false,
       "next_period": {
@@ -1981,7 +1981,7 @@
       "last_allocation_date": "10-12-2026",
       "blocking_period": "19-11-2026 - 03-12-2026",
       "suspension_period": "",
-      "official_update_date": "2026-12-23",
+      "official_update_date": "2026-12-24",
       "detail_url": "https://ec.europa.eu/taxation_customs/dds2/taric/s/quota_tariff_details.jsp?Lang=en&StartDate=2026-10-01&Code=099721",
       "not_yet_effective": false,
       "next_period": {
