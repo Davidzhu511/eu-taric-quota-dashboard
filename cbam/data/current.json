@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-26T21:00:07.149581+00:00",
+    "checked_at": "2026-12-27T21:30:10.036087+00:00",
     "data_date": "2026-12-14",
     "status": "ok",
     "errors": [],
-    "auctions_due_through": "2026-12-26",
+    "auctions_due_through": "2026-12-27",
     "methodology_version": "3.0.0"
   },
   "sources": {
@@ -5405,7 +5405,7 @@
     ]
   },
   "procurement_window": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "next_effective_from": null,
     "mode": "simulation",
     "current": {
@@ -5468,7 +5468,7 @@
     "direction": "within_threshold",
     "history_lower": 6,
     "history_equal": 0,
-    "evidence_as_of": "2026-12-26",
+    "evidence_as_of": "2026-12-27",
     "actionable": false
   },
   "public_score": {
