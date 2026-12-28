@@ -1,16 +1,18 @@
 {
   "meta": {
     "status": "research_note",
-    "updated_at": "2026-12-18T07:46:00+01:00",
+    "updated_at": "2026-12-28T07:48:00+01:00",
     "confidence": "high",
-    "public_data_date": "2026-12-17"
+    "public_data_date": "2026-12-17",
+    "public_checked_at": "2026-12-28T07:48:00+01:00"
   },
-  "headline": "英国 2027 年起核对 £50,000 登记门槛，首年登记延至 2028 年 1 月",
-  "summary": "英国钢铁 2027Q1 正式税率 £10.33/tCO₂e。自 2027-01-01 起每日检查未来 30 天预计达到计税时点的全部范围内商品合计货值，每月首日回看过去 12 个月（首年仅追溯至 2027-01-01）。达到 £50,000 按两项测试较早触发日留档，首年触发者 2028-01-01 起至 01-31 登记。",
+  "headline": "英国跨年钢材按计税时点核对季度与登记门槛",
+  "summary": "2027Q1 英国钢铁税率 £10.33/tCO₂e。跨年在途或海关特殊程序下的货物须逐票核对计税时点。一般按进口关税责任产生或本应产生时判断，不受进口关税约束的货物按入境时判断。特殊程序须核对转入自由流通、关税条件与加工例外。",
   "bullets": [
     "按商品编码核实范围，按英国进口季度匹配税率。",
     "页面更新日与各季度税率首次公布日分别记录。",
-    "HMRC 2026-12-15 发布 2027Q1 碳价减免专用汇率，£1 = CNY 8.9144。仅用于符合条件的减免折算，列入表内不代表自动获得减免。"
+    "HMRC 2026-12-15 发布 2027Q1 碳价减免专用汇率，£1 = CNY 8.9144。仅用于符合条件的减免折算，列入表内不代表自动获得减免。",
+    "英国钢铁 2027Q1 正式税率 £10.33/tCO₂e。自 2027-01-01 起每日检查未来 30 天预计达到计税时点的全部范围内商品合计货值，每月首日回看过去 12 个月（首年仅追溯至 2027-01-01）。达到 £50,000 按两项测试较早触发日留档，首年触发者 2028-01-01 起至 01-31 登记。"
   ],
   "sources": [
     {
@@ -28,6 +30,10 @@
     {
       "name": "首年安排",
       "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary"
+    },
+    {
+      "name": "HMRC 特殊海关程序与登记门槛",
+      "url": "https://www.gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold"
     }
   ],
   "overlay_score": null
