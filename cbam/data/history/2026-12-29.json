@@ -1,10 +1,10 @@
 {
   "meta": {
-    "checked_at": "2026-12-29T01:10:28.425337+00:00",
+    "checked_at": "2026-12-29T22:45:39.360621+00:00",
     "data_date": "2026-12-14",
     "status": "ok",
     "errors": [],
-    "auctions_due_through": "2026-12-28",
+    "auctions_due_through": "2026-12-29",
     "methodology_version": "3.0.0"
   },
   "sources": {
