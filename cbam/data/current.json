@@ -1,14 +1,14 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T22:45:02.805428+00:00",
+    "checked_at": "2027-01-01T22:49:32.629489+00:00",
     "data_date": "2026-12-14",
     "status": "ok",
     "errors": [],
-    "auctions_due_through": "2026-12-31",
+    "auctions_due_through": "2027-01-01",
     "methodology_version": "3.0.0"
   },
   "sources": {
-    "eex_auction_report": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+    "eex_auction_report": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2027-data.xlsx",
     "eex_auction_page": "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
     "eex_cbam_reference": "https://www.eex.com/en/markets/environmentals/environmental-indices",
     "ec_cbam_price": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
@@ -58,1710 +58,6 @@
     }
   },
   "auctions": [
-    {
-      "date": "2025-01-07",
-      "price": 71.02,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-08",
-      "price": 71.5,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-01-09",
-      "price": 70.01,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-10",
-      "price": 70.63,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-01-13",
-      "price": 74.4,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-14",
-      "price": 74.45,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-16",
-      "price": 75.7,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-17",
-      "price": 77.3,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-01-20",
-      "price": 76.4,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-21",
-      "price": 77.3,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-22",
-      "price": 76.71,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-01-23",
-      "price": 79.06,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-24",
-      "price": 78.43,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-01-27",
-      "price": 77.7,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-28",
-      "price": 77.06,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-30",
-      "price": 81.57,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-01-31",
-      "price": 81.11,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-02-03",
-      "price": 80.39,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-04",
-      "price": 79.06,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-05",
-      "price": 77.87,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-02-06",
-      "price": 79.75,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-07",
-      "price": 80.71,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-02-10",
-      "price": 81.27,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-11",
-      "price": 80.08,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-13",
-      "price": 76.77,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-14",
-      "price": 75.84,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-02-17",
-      "price": 77.02,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-18",
-      "price": 74.53,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-19",
-      "price": 72.9,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-02-20",
-      "price": 71.21,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-21",
-      "price": 73.01,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-02-24",
-      "price": 70.8,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-25",
-      "price": 71.15,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-27",
-      "price": 69.96,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-02-28",
-      "price": 70.65,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-03-03",
-      "price": 70.31,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-04",
-      "price": 68.1,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-05",
-      "price": 67.99,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-03-06",
-      "price": 66.58,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-07",
-      "price": 67.77,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-03-10",
-      "price": 68.18,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-11",
-      "price": 67.02,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-13",
-      "price": 68.2,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-14",
-      "price": 68.65,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-03-17",
-      "price": 68.53,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-18",
-      "price": 68.66,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-19",
-      "price": 71.35,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-03-20",
-      "price": 71.54,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-21",
-      "price": 71.56,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-03-24",
-      "price": 69.85,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-25",
-      "price": 69.61,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-27",
-      "price": 68.41,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-03-28",
-      "price": 67.36,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-03-31",
-      "price": 66.8,
-      "volume": 3246500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-01",
-      "price": 66.71,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-02",
-      "price": 68.62,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-04-03",
-      "price": 65.75,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-04",
-      "price": 63.8,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-04-07",
-      "price": 59.76,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-08",
-      "price": 60.35,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-10",
-      "price": 62.08,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-11",
-      "price": 61.01,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-04-14",
-      "price": 64.6,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-15",
-      "price": 66.21,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-16",
-      "price": 65.98,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-04-17",
-      "price": 65.06,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-22",
-      "price": 63.3,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-24",
-      "price": 63.93,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-25",
-      "price": 65.89,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-04-28",
-      "price": 64.2,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-29",
-      "price": 63.55,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-04-30",
-      "price": 65.05,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-05-05",
-      "price": 66.64,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-06",
-      "price": 67.88,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-08",
-      "price": 70.3,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-09",
-      "price": 70.2,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-05-12",
-      "price": 71.01,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-13",
-      "price": 71.69,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-14",
-      "price": 71.85,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-05-15",
-      "price": 70.11,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-16",
-      "price": 72.94,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-05-19",
-      "price": 69.44,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-20",
-      "price": 70.69,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-22",
-      "price": 71.84,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-23",
-      "price": 71.11,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-05-27",
-      "price": 71.51,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-05-28",
-      "price": 70.54,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-06-02",
-      "price": 70.58,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-03",
-      "price": 70.61,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-05",
-      "price": 72.54,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-06",
-      "price": 72.3,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-06-10",
-      "price": 72.16,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-11",
-      "price": 73.5,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-06-12",
-      "price": 72.71,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-13",
-      "price": 75.36,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-06-16",
-      "price": 74.51,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-17",
-      "price": 74.05,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-19",
-      "price": 73.48,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-20",
-      "price": 71.97,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-06-23",
-      "price": 72.0,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-24",
-      "price": 72.91,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-25",
-      "price": 71.72,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-06-26",
-      "price": 69.46,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-06-27",
-      "price": 69.4,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-06-30",
-      "price": 68.95,
-      "volume": 3246500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-01",
-      "price": 69.01,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-03",
-      "price": 70.52,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-04",
-      "price": 70.85,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-07-07",
-      "price": 70.34,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-08",
-      "price": 69.96,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-09",
-      "price": 69.88,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-07-10",
-      "price": 70.44,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-11",
-      "price": 69.3,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-07-14",
-      "price": 70.42,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-15",
-      "price": 69.76,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-17",
-      "price": 70.05,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-18",
-      "price": 69.68,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-07-21",
-      "price": 69.53,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-22",
-      "price": 68.73,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-23",
-      "price": 69.1,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-07-24",
-      "price": 68.89,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-25",
-      "price": 70.22,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-07-28",
-      "price": 70.63,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-29",
-      "price": 70.53,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-07-31",
-      "price": 72.0,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-01",
-      "price": 71.14,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-08-04",
-      "price": 69.52,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-05",
-      "price": 70.07,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-06",
-      "price": 70.74,
-      "volume": 2072500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-08-07",
-      "price": 70.1,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-08",
-      "price": 72.14,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-08-11",
-      "price": 72.18,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-12",
-      "price": 71.3,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-14",
-      "price": 70.54,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-15",
-      "price": 70.13,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-08-18",
-      "price": 70.21,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-19",
-      "price": 71.37,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-20",
-      "price": 70.47,
-      "volume": 2069000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-08-21",
-      "price": 71.19,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-22",
-      "price": 72.05,
-      "volume": 1607000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-08-25",
-      "price": 71.36,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-26",
-      "price": 71.31,
-      "volume": 3245500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-28",
-      "price": 71.18,
-      "volume": 3244500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-08-29",
-      "price": 71.3,
-      "volume": 1614500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-09-01",
-      "price": 73.14,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-02",
-      "price": 73.5,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-03",
-      "price": 73.27,
-      "volume": 2162500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-09-04",
-      "price": 74.38,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-05",
-      "price": 75.44,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-09-08",
-      "price": 75.21,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-09",
-      "price": 76.4,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-11",
-      "price": 76.07,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-12",
-      "price": 75.02,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-09-15",
-      "price": 75.02,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-16",
-      "price": 76.17,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-17",
-      "price": 77.53,
-      "volume": 2162500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-09-18",
-      "price": 77.22,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-19",
-      "price": 76.57,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-09-22",
-      "price": 76.8,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-23",
-      "price": 75.6,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-25",
-      "price": 75.56,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-26",
-      "price": 75.17,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-09-29",
-      "price": 75.2,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-09-30",
-      "price": 75.95,
-      "volume": 3268500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-01",
-      "price": 74.3,
-      "volume": 2162500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-10-02",
-      "price": 76.05,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-06",
-      "price": 79.19,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-07",
-      "price": 78.3,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-08",
-      "price": 77.39,
-      "volume": 796500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 NIR"
-    },
-    {
-      "date": "2025-10-09",
-      "price": 77.95,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-10",
-      "price": 79.22,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-10-13",
-      "price": 78.66,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-14",
-      "price": 76.91,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-15",
-      "price": 76.58,
-      "volume": 2162500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-10-16",
-      "price": 77.82,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-17",
-      "price": 77.99,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-10-20",
-      "price": 78.75,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-21",
-      "price": 78.94,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-23",
-      "price": 78.54,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-24",
-      "price": 78.47,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-10-27",
-      "price": 77.56,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-28",
-      "price": 77.85,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-29",
-      "price": 78.55,
-      "volume": 2162500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-10-30",
-      "price": 78.71,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-10-31",
-      "price": 78.66,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-11-03",
-      "price": 79.3,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-04",
-      "price": 81.26,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-06",
-      "price": 80.07,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-07",
-      "price": 79.76,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-11-10",
-      "price": 79.97,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-11",
-      "price": 79.91,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-12",
-      "price": 81.51,
-      "volume": 2162500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-11-13",
-      "price": 81.31,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-14",
-      "price": 80.85,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-11-17",
-      "price": 80.25,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-18",
-      "price": 80.41,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-20",
-      "price": 81.16,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-21",
-      "price": 80.47,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-11-24",
-      "price": 80.0,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-25",
-      "price": 81.19,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-26",
-      "price": 81.51,
-      "volume": 2162500,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-11-27",
-      "price": 81.07,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-11-28",
-      "price": 82.6,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-12-01",
-      "price": 83.01,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-12-02",
-      "price": 82.19,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-12-04",
-      "price": 81.39,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-12-05",
-      "price": 82.25,
-      "volume": 1691000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-12-08",
-      "price": 82.17,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-12-09",
-      "price": 82.22,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-12-10",
-      "price": 82.18,
-      "volume": 2166000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 PL"
-    },
-    {
-      "date": "2025-12-11",
-      "price": 83.77,
-      "volume": 3268000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
-    {
-      "date": "2025-12-12",
-      "price": 83.65,
-      "volume": 1696000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period DE"
-    },
-    {
-      "date": "2025-12-15",
-      "price": 84.6,
-      "volume": 3273000,
-      "status": "successful",
-      "contract": "T3PA",
-      "auction_name": "Auction 4. Period CAP3 EU"
-    },
     {
       "date": "2026-01-07",
       "price": 86.27,
@@ -3742,6 +2038,271 @@
         "2026-12-30": 0,
         "2026-12-31": 0
       }
+    },
+    "2027": {
+      "source": "https://www.eex.com/fileadmin/EEX/Downloads/Trading/Calendar/Auction_Calendar/EEX_ETS1_Auction_Calendar_2027_30.9.2026.xlsx",
+      "days": {
+        "2027-01-04": 0,
+        "2027-01-05": 0,
+        "2027-01-06": 0,
+        "2027-01-07": 2215500,
+        "2027-01-08": 1290000,
+        "2027-01-11": 2215500,
+        "2027-01-12": 2215500,
+        "2027-01-13": 1685000,
+        "2027-01-14": 2215500,
+        "2027-01-15": 1290000,
+        "2027-01-18": 2215500,
+        "2027-01-19": 2215500,
+        "2027-01-20": 0,
+        "2027-01-21": 2215500,
+        "2027-01-22": 1290000,
+        "2027-01-25": 2215500,
+        "2027-01-26": 2215500,
+        "2027-01-27": 1685000,
+        "2027-01-28": 2215500,
+        "2027-01-29": 1290000,
+        "2027-02-01": 2215500,
+        "2027-02-02": 2215500,
+        "2027-02-03": 0,
+        "2027-02-04": 2215500,
+        "2027-02-05": 1290000,
+        "2027-02-08": 2215500,
+        "2027-02-09": 2215500,
+        "2027-02-10": 1685000,
+        "2027-02-11": 2215500,
+        "2027-02-12": 1290000,
+        "2027-02-15": 2215500,
+        "2027-02-16": 2215500,
+        "2027-02-17": 0,
+        "2027-02-18": 2215500,
+        "2027-02-19": 1290000,
+        "2027-02-22": 2215500,
+        "2027-02-23": 2215500,
+        "2027-02-24": 1685000,
+        "2027-02-25": 2215500,
+        "2027-02-26": 1290000,
+        "2027-03-01": 2215500,
+        "2027-03-02": 2215500,
+        "2027-03-03": 0,
+        "2027-03-04": 2215500,
+        "2027-03-05": 1290000,
+        "2027-03-08": 2215500,
+        "2027-03-09": 2215500,
+        "2027-03-10": 1685000,
+        "2027-03-11": 2215500,
+        "2027-03-12": 1290000,
+        "2027-03-15": 2215500,
+        "2027-03-16": 2215500,
+        "2027-03-17": 0,
+        "2027-03-18": 2215500,
+        "2027-03-19": 1290000,
+        "2027-03-22": 2215500,
+        "2027-03-23": 2215500,
+        "2027-03-24": 1685000,
+        "2027-03-25": 2215500,
+        "2027-03-26": 0,
+        "2027-03-29": 0,
+        "2027-03-30": 2216500,
+        "2027-03-31": 0,
+        "2027-04-01": 2215500,
+        "2027-04-02": 1290000,
+        "2027-04-05": 2215500,
+        "2027-04-06": 2215500,
+        "2027-04-07": 1685000,
+        "2027-04-08": 2215500,
+        "2027-04-09": 1290000,
+        "2027-04-12": 2215500,
+        "2027-04-13": 2215500,
+        "2027-04-14": 0,
+        "2027-04-15": 2215500,
+        "2027-04-16": 1290000,
+        "2027-04-19": 2215500,
+        "2027-04-20": 2215500,
+        "2027-04-21": 1685000,
+        "2027-04-22": 2215500,
+        "2027-04-23": 1290000,
+        "2027-04-26": 2215500,
+        "2027-04-27": 2215500,
+        "2027-04-28": 0,
+        "2027-04-29": 2215500,
+        "2027-04-30": 1290000,
+        "2027-05-03": 2215500,
+        "2027-05-04": 2215500,
+        "2027-05-05": 1685000,
+        "2027-05-06": 0,
+        "2027-05-07": 0,
+        "2027-05-10": 2215500,
+        "2027-05-11": 2215500,
+        "2027-05-12": 0,
+        "2027-05-13": 2215500,
+        "2027-05-14": 1290000,
+        "2027-05-17": 0,
+        "2027-05-18": 2215500,
+        "2027-05-19": 1685000,
+        "2027-05-20": 2215500,
+        "2027-05-21": 1290000,
+        "2027-05-24": 2215500,
+        "2027-05-25": 2215500,
+        "2027-05-26": 0,
+        "2027-05-27": 2215500,
+        "2027-05-28": 1290000,
+        "2027-05-31": 0,
+        "2027-06-01": 2215500,
+        "2027-06-02": 1685000,
+        "2027-06-03": 2215500,
+        "2027-06-04": 1290000,
+        "2027-06-07": 2215500,
+        "2027-06-08": 2215500,
+        "2027-06-09": 0,
+        "2027-06-10": 2215500,
+        "2027-06-11": 1290000,
+        "2027-06-14": 2215500,
+        "2027-06-15": 2215500,
+        "2027-06-16": 1685000,
+        "2027-06-17": 2215500,
+        "2027-06-18": 1290000,
+        "2027-06-21": 2215500,
+        "2027-06-22": 2215500,
+        "2027-06-23": 0,
+        "2027-06-24": 2215500,
+        "2027-06-25": 1290000,
+        "2027-06-28": 2215500,
+        "2027-06-29": 2216500,
+        "2027-06-30": 1685000,
+        "2027-07-01": 2215500,
+        "2027-07-02": 1290000,
+        "2027-07-05": 2215500,
+        "2027-07-06": 2215500,
+        "2027-07-07": 0,
+        "2027-07-08": 2215500,
+        "2027-07-09": 1290000,
+        "2027-07-12": 2215500,
+        "2027-07-13": 2215500,
+        "2027-07-14": 1685000,
+        "2027-07-15": 2215500,
+        "2027-07-16": 1290000,
+        "2027-07-19": 2215500,
+        "2027-07-20": 2215500,
+        "2027-07-21": 0,
+        "2027-07-22": 2215500,
+        "2027-07-23": 1290000,
+        "2027-07-26": 2215500,
+        "2027-07-27": 2215500,
+        "2027-07-28": 1685000,
+        "2027-07-29": 2215500,
+        "2027-07-30": 1290000,
+        "2027-08-02": 2215500,
+        "2027-08-03": 2215500,
+        "2027-08-04": 0,
+        "2027-08-05": 2215500,
+        "2027-08-06": 1290000,
+        "2027-08-09": 2215500,
+        "2027-08-10": 2215500,
+        "2027-08-11": 1685000,
+        "2027-08-12": 2215500,
+        "2027-08-13": 1290000,
+        "2027-08-16": 2215500,
+        "2027-08-17": 2215500,
+        "2027-08-18": 0,
+        "2027-08-19": 2215500,
+        "2027-08-20": 1290000,
+        "2027-08-23": 2215500,
+        "2027-08-24": 2215500,
+        "2027-08-25": 1689500,
+        "2027-08-26": 2215500,
+        "2027-08-27": 1279500,
+        "2027-08-30": 2215500,
+        "2027-08-31": 2322500,
+        "2027-09-01": 0,
+        "2027-09-02": 3133500,
+        "2027-09-03": 2272500,
+        "2027-09-06": 3133500,
+        "2027-09-07": 3133500,
+        "2027-09-08": 2640000,
+        "2027-09-09": 3133500,
+        "2027-09-10": 2272500,
+        "2027-09-13": 3133500,
+        "2027-09-14": 3133500,
+        "2027-09-15": 0,
+        "2027-09-16": 3133500,
+        "2027-09-17": 2272500,
+        "2027-09-20": 3133500,
+        "2027-09-21": 3133500,
+        "2027-09-22": 2640000,
+        "2027-09-23": 3133500,
+        "2027-09-24": 2272500,
+        "2027-09-27": 3133500,
+        "2027-09-28": 3133500,
+        "2027-09-29": 0,
+        "2027-09-30": 3134500,
+        "2027-10-01": 2272500,
+        "2027-10-04": 3133500,
+        "2027-10-05": 3133500,
+        "2027-10-06": 2640000,
+        "2027-10-07": 3133500,
+        "2027-10-08": 2272500,
+        "2027-10-11": 3133500,
+        "2027-10-12": 3133500,
+        "2027-10-13": 896500,
+        "2027-10-14": 3133500,
+        "2027-10-15": 2272500,
+        "2027-10-18": 3133500,
+        "2027-10-19": 3133500,
+        "2027-10-20": 2640000,
+        "2027-10-21": 3133500,
+        "2027-10-22": 2272500,
+        "2027-10-25": 3133500,
+        "2027-10-26": 3133500,
+        "2027-10-27": 0,
+        "2027-10-28": 3133500,
+        "2027-10-29": 2272500,
+        "2027-11-01": 3133500,
+        "2027-11-02": 3133500,
+        "2027-11-03": 2640000,
+        "2027-11-04": 3133500,
+        "2027-11-05": 2272500,
+        "2027-11-08": 3133500,
+        "2027-11-09": 3133500,
+        "2027-11-10": 0,
+        "2027-11-11": 3133500,
+        "2027-11-12": 2272500,
+        "2027-11-15": 3133500,
+        "2027-11-16": 3133500,
+        "2027-11-17": 2640000,
+        "2027-11-18": 3133500,
+        "2027-11-19": 2272500,
+        "2027-11-22": 3133500,
+        "2027-11-23": 3133500,
+        "2027-11-24": 0,
+        "2027-11-25": 3133500,
+        "2027-11-26": 2272500,
+        "2027-11-29": 3133500,
+        "2027-11-30": 3133500,
+        "2027-12-01": 2640000,
+        "2027-12-02": 3133500,
+        "2027-12-03": 2272500,
+        "2027-12-06": 3133500,
+        "2027-12-07": 3133500,
+        "2027-12-08": 0,
+        "2027-12-09": 3133500,
+        "2027-12-10": 2272500,
+        "2027-12-13": 3133500,
+        "2027-12-14": 3133500,
+        "2027-12-15": 2641000,
+        "2027-12-16": 3133500,
+        "2027-12-17": 2274500,
+        "2027-12-20": 3106500,
+        "2027-12-21": 0,
+        "2027-12-22": 0,
+        "2027-12-23": 0,
+        "2027-12-24": 0,
+        "2027-12-27": 0,
+        "2027-12-28": 0,
+        "2027-12-29": 0,
+        "2027-12-30": 0,
+        "2027-12-31": 0
+      }
     }
   },
   "auction_analytics": {
@@ -3754,336 +2315,6 @@
       "auction_name": "Auction 4. Period CAP3 EU"
     },
     "weekly": [
-      {
-        "week_start": "2025-05-26",
-        "week_end": "2025-06-01",
-        "price": 71.13,
-        "volume": 5318000,
-        "auctions": 2,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-06-02",
-        "week_end": "2025-06-08",
-        "price": 71.39,
-        "volume": 11343500,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-06-09",
-        "week_end": "2025-06-15",
-        "price": 73.11,
-        "volume": 10170500,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-06-16",
-        "week_end": "2025-06-22",
-        "price": 73.72,
-        "volume": 11343500,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-06-23",
-        "week_end": "2025-06-29",
-        "price": 71.25,
-        "volume": 13416000,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-06-30",
-        "week_end": "2025-07-06",
-        "price": 69.69,
-        "volume": 11344500,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-07-07",
-        "week_end": "2025-07-13",
-        "price": 70.08,
-        "volume": 13416000,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-07-14",
-        "week_end": "2025-07-20",
-        "price": 70.02,
-        "volume": 11343500,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-07-21",
-        "week_end": "2025-07-27",
-        "price": 69.2,
-        "volume": 13416000,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-07-28",
-        "week_end": "2025-08-03",
-        "price": 71.07,
-        "volume": 11343500,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-08-04",
-        "week_end": "2025-08-10",
-        "price": 70.3,
-        "volume": 13416000,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-08-11",
-        "week_end": "2025-08-17",
-        "price": 71.17,
-        "volume": 11343500,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-08-18",
-        "week_end": "2025-08-24",
-        "price": 70.99,
-        "volume": 13412500,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-08-25",
-        "week_end": "2025-08-31",
-        "price": 71.29,
-        "volume": 11350000,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-09-01",
-        "week_end": "2025-09-07",
-        "price": 73.83,
-        "volume": 13657500,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-09-08",
-        "week_end": "2025-09-14",
-        "price": 75.76,
-        "volume": 11495000,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-09-15",
-        "week_end": "2025-09-21",
-        "price": 76.41,
-        "volume": 13657500,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-09-22",
-        "week_end": "2025-09-28",
-        "price": 75.87,
-        "volume": 11495000,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-09-29",
-        "week_end": "2025-10-05",
-        "price": 75.47,
-        "volume": 11967000,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-10-06",
-        "week_end": "2025-10-12",
-        "price": 78.51,
-        "volume": 12291500,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-10-13",
-        "week_end": "2025-10-19",
-        "price": 77.63,
-        "volume": 13657500,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-10-20",
-        "week_end": "2025-10-26",
-        "price": 78.7,
-        "volume": 11495000,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-10-27",
-        "week_end": "2025-11-02",
-        "price": 78.2,
-        "volume": 13657500,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-11-03",
-        "week_end": "2025-11-09",
-        "price": 80.14,
-        "volume": 11495000,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-11-10",
-        "week_end": "2025-11-16",
-        "price": 80.63,
-        "volume": 13657500,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-11-17",
-        "week_end": "2025-11-23",
-        "price": 80.59,
-        "volume": 11495000,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-11-24",
-        "week_end": "2025-11-30",
-        "price": 81.1,
-        "volume": 13657500,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-12-01",
-        "week_end": "2025-12-07",
-        "price": 82.2,
-        "volume": 11495000,
-        "auctions": 4,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-12-08",
-        "week_end": "2025-12-14",
-        "price": 82.75,
-        "volume": 13666000,
-        "auctions": 5,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
-      {
-        "week_start": "2025-12-15",
-        "week_end": "2025-12-21",
-        "price": 84.6,
-        "volume": 3273000,
-        "auctions": 1,
-        "planned_volume": null,
-        "planned_auctions": null,
-        "complete": false,
-        "eligible_estimate": false
-      },
       {
         "week_start": "2026-01-05",
         "week_end": "2026-01-11",
@@ -4636,38 +2867,6 @@
       }
     ],
     "quarterly": [
-      {
-        "year": 2025,
-        "quarter": 1,
-        "price": 73.31,
-        "volume": 148558000,
-        "auctions": 54,
-        "complete": false
-      },
-      {
-        "year": 2025,
-        "quarter": 2,
-        "price": 68.75,
-        "volume": 140925500,
-        "auctions": 51,
-        "complete": false
-      },
-      {
-        "year": 2025,
-        "quarter": 3,
-        "price": 72.18,
-        "volume": 163980500,
-        "auctions": 59,
-        "complete": false
-      },
-      {
-        "year": 2025,
-        "quarter": 4,
-        "price": 79.96,
-        "volume": 135271000,
-        "auctions": 49,
-        "complete": false
-      },
       {
         "year": 2026,
         "quarter": 1,
@@ -5405,26 +3604,6 @@
     ]
   },
   "procurement_window": {
-    "as_of": "2026-12-31",
-    "next_effective_from": null,
-    "mode": "simulation",
-    "current": null,
-    "next": null,
-    "score": null,
-    "max_score": 100,
-    "spread": null,
-    "impact_per_1000": null,
-    "threshold": null,
-    "spread_points": null,
-    "history_points": null,
-    "percentile": null,
-    "history_weeks": 0,
-    "direction": null,
-    "official_source_verified": true,
-    "market_source_verified": true,
-    "actionable": false
-  },
-  "morning_window": {
     "as_of": "2027-01-01",
     "next_effective_from": null,
     "mode": "simulation",
@@ -5440,7 +3619,27 @@
     "percentile": null,
     "history_weeks": 0,
     "direction": null,
-    "evidence_as_of": "2026-12-31",
+    "official_source_verified": true,
+    "market_source_verified": false,
+    "actionable": false
+  },
+  "morning_window": {
+    "as_of": "2027-01-04",
+    "next_effective_from": null,
+    "mode": "simulation",
+    "current": null,
+    "next": null,
+    "score": null,
+    "max_score": 100,
+    "spread": null,
+    "impact_per_1000": null,
+    "threshold": null,
+    "spread_points": null,
+    "history_points": null,
+    "percentile": null,
+    "history_weeks": 0,
+    "direction": null,
+    "evidence_as_of": "2027-01-01",
     "actionable": false
   },
   "public_score": {

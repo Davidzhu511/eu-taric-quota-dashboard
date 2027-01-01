@@ -1,19 +1,19 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T22:45:08+00:00",
+    "updated_at": "2027-01-01T22:49:40+00:00",
     "status": "public_only_fallback",
     "producer": "github_actions",
     "confidence": "公开市场快照",
     "research_completed": false,
     "public_data_date": "2026-12-14",
-    "public_checked_at": "2026-12-31T22:45:02.805428+00:00"
+    "public_checked_at": "2027-01-01T22:49:32.629489+00:00"
   },
   "overlay_score": null,
   "headline": "暂无新增公开研究",
   "summary": "最近拍卖日期为 2026-12-14。价格比较见购证窗口。",
   "bullets": [],
   "sources": [
-    "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx",
+    "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2027-data.xlsx",
     "https://www.eex.com/en/markets/environmentals/eu-ets1-eu-ets2-auctions/eu-ets1-auctions",
     "https://www.eex.com/en/markets/environmentals/environmental-indices",
     "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
