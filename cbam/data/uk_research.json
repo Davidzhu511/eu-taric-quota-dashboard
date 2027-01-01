@@ -1,14 +1,15 @@
 {
   "meta": {
     "status": "research_note",
-    "updated_at": "2026-12-28T07:48:00+01:00",
+    "updated_at": "2027-01-01T07:43:05+01:00",
     "confidence": "high",
     "public_data_date": "2026-12-17",
-    "public_checked_at": "2026-12-28T07:48:00+01:00"
+    "public_checked_at": "2027-01-01T07:43:05+01:00"
   },
-  "headline": "英国跨年钢材按计税时点核对季度与登记门槛",
-  "summary": "2027Q1 英国钢铁税率 £10.33/tCO₂e。跨年在途或海关特殊程序下的货物须逐票核对计税时点。一般按进口关税责任产生或本应产生时判断，不受进口关税约束的货物按入境时判断。特殊程序须核对转入自由流通、关税条件与加工例外。",
+  "headline": "英国钢铁进口自2027年1月1日起逐项留档",
+  "summary": "即使未达到登记门槛，英国进口商也须保存范围内商品的进口记录。2027Q1 英国钢铁税率 £10.33/tCO₂e。跨年在途或海关特殊程序下的货物须逐票核对计税时点。一般按进口关税责任产生或本应产生时判断，不受进口关税约束的货物按入境时判断。特殊程序须核对转入自由流通、关税条件与加工例外。",
   "bullets": [
+    "保存8位商品编码及品名、计税日期、货值、重量、原产地证明和适用的豁免证据。一般进口记录从创建日或相关会计期末较晚者起保存6年。采用实际排放申报须留存相应核查报告或摘要。",
     "按商品编码核实范围，按英国进口季度匹配税率。",
     "页面更新日与各季度税率首次公布日分别记录。",
     "HMRC 2026-12-15 发布 2027Q1 碳价减免专用汇率，£1 = CNY 8.9144。仅用于符合条件的减免折算，列入表内不代表自动获得减免。",
@@ -34,6 +35,10 @@
     {
       "name": "HMRC 特殊海关程序与登记门槛",
       "url": "https://www.gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold"
+    },
+    {
+      "name": "HMRC 进口留档要求",
+      "url": "https://www.gov.uk/guidance/keeping-records-for-carbon-border-adjustment-mechanism-cbam"
     }
   ],
   "overlay_score": null
